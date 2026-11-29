@@ -1073,3 +1073,5 @@
 {"event":"disappeared","ts":"2026-11-29T12:00:00Z","country":"cn","app_id":"590338362","item_key":"6个月音乐包","kind":"iap","old_price":45,"new_price":null}
 {"event":"disappeared","ts":"2026-11-29T12:00:00Z","country":"cn","app_id":"590338362","item_key":"12个月音乐包","kind":"iap","old_price":88,"new_price":null}
 {"event":"disappeared","ts":"2026-11-29T12:00:00Z","country":"cn","app_id":"590338362","item_key":"豪华会员升级包","kind":"iap","old_price":6,"new_price":null}
+{"event":"appeared","ts":"2026-11-29T16:00:00Z","country":"us","app_id":"1017492454","item_key":"YouTube Premium Family#2","kind":"iap","old_price":null,"new_price":34.99}
+{"event":"disappeared","ts":"2026-11-29T16:00:00Z","country":"us","app_id":"1017492454","item_key":"YouTube Red","kind":"iap","old_price":20.99,"new_price":null}
