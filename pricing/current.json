@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T08:30:47.664Z",
-  "data_ts": "2026-11-29T08:00:00Z",
+  "generated_at": "2026-11-29T10:30:47.245Z",
+  "data_ts": "2026-11-29T10:00:00Z",
   "display_timezone": "Asia/Shanghai",
   "apps": [
     {
@@ -584,94 +584,94 @@
       "has_iap": true,
       "items": [
         {
-          "item_key": "连续包月黑胶VIP",
+          "item_key": "70积分",
           "item_kind": "iap",
-          "name": "连续包月黑胶VIP",
-          "price": 15,
+          "name": "70积分",
+          "price": 1,
           "currency": "CNY",
-          "formatted_price": "¥15.00",
-          "delta": 0
+          "formatted_price": "¥1.00",
+          "delta": null
         },
         {
-          "item_key": "连续包月黑胶VIP#2",
+          "item_key": "210积分",
           "item_kind": "iap",
-          "name": "连续包月黑胶VIP",
-          "price": 15,
+          "name": "210积分",
+          "price": 3,
           "currency": "CNY",
-          "formatted_price": "¥15.00",
-          "delta": 0
+          "formatted_price": "¥3.00",
+          "delta": null
         },
         {
-          "item_key": "黑胶VIP连续包月",
+          "item_key": "420积分",
           "item_kind": "iap",
-          "name": "黑胶VIP连续包月",
-          "price": 15,
+          "name": "420积分",
+          "price": 6,
           "currency": "CNY",
-          "formatted_price": "¥15.00",
-          "delta": 0
+          "formatted_price": "¥6.00",
+          "delta": null
         },
         {
-          "item_key": "黑胶VIP连续包月(新客专享)",
+          "item_key": "720积分",
           "item_kind": "iap",
-          "name": "黑胶VIP连续包月(新客专享)",
-          "price": 15,
-          "currency": "CNY",
-          "formatted_price": "¥15.00",
-          "delta": 0
-        },
-        {
-          "item_key": "连续包月音乐包",
-          "item_kind": "iap",
-          "name": "连续包月音乐包",
-          "price": 8,
-          "currency": "CNY",
-          "formatted_price": "¥8.00",
-          "delta": 0
-        },
-        {
-          "item_key": "连续包月黑胶VIP促销",
-          "item_kind": "iap",
-          "name": "连续包月黑胶VIP促销",
-          "price": 15,
-          "currency": "CNY",
-          "formatted_price": "¥15.00",
-          "delta": 0
-        },
-        {
-          "item_key": "黑胶VIP连续包月#2",
-          "item_kind": "iap",
-          "name": "黑胶VIP连续包月",
-          "price": 15,
-          "currency": "CNY",
-          "formatted_price": "¥15.00",
-          "delta": 0
-        },
-        {
-          "item_key": "黑胶VIP首月5元",
-          "item_kind": "iap",
-          "name": "黑胶VIP首月5元",
+          "name": "720积分",
           "price": 12,
           "currency": "CNY",
           "formatted_price": "¥12.00",
-          "delta": 0
+          "delta": null
         },
         {
-          "item_key": "黑胶VIP连续包月#3",
+          "item_key": "1750积分",
           "item_kind": "iap",
-          "name": "黑胶VIP连续包月",
-          "price": 15,
+          "name": "1750积分",
+          "price": 25,
           "currency": "CNY",
-          "formatted_price": "¥15.00",
-          "delta": 0
+          "formatted_price": "¥25.00",
+          "delta": null
         },
         {
-          "item_key": "黑胶VIP连续包月#4",
+          "item_key": "3500积分",
           "item_kind": "iap",
-          "name": "黑胶VIP连续包月",
-          "price": 15,
+          "name": "3500积分",
+          "price": 50,
           "currency": "CNY",
-          "formatted_price": "¥15.00",
-          "delta": 0
+          "formatted_price": "¥50.00",
+          "delta": null
+        },
+        {
+          "item_key": "1个月音乐包",
+          "item_kind": "iap",
+          "name": "1个月音乐包",
+          "price": 8,
+          "currency": "CNY",
+          "formatted_price": "¥8.00",
+          "delta": null
+        },
+        {
+          "item_key": "6个月音乐包",
+          "item_kind": "iap",
+          "name": "6个月音乐包",
+          "price": 45,
+          "currency": "CNY",
+          "formatted_price": "¥45.00",
+          "delta": null
+        },
+        {
+          "item_key": "12个月音乐包",
+          "item_kind": "iap",
+          "name": "12个月音乐包",
+          "price": 88,
+          "currency": "CNY",
+          "formatted_price": "¥88.00",
+          "delta": null
+        },
+        {
+          "item_key": "豪华会员升级包",
+          "item_kind": "iap",
+          "name": "豪华会员升级包",
+          "price": 6,
+          "currency": "CNY",
+          "formatted_price": "¥6.00",
+          "delta": null
         }
       ],
       "iap_status": "ok",
