@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T18:30:57.691Z",
-  "data_ts": "2026-11-30T18:00:00Z",
+  "generated_at": "2026-11-30T20:30:51.097Z",
+  "data_ts": "2026-11-30T20:00:00Z",
   "display_timezone": "Asia/Shanghai",
   "apps": [
     {
@@ -405,21 +405,21 @@
           "delta": 0
         },
         {
-          "item_key": "YouTube Music#3",
-          "item_kind": "iap",
-          "name": "YouTube Music",
-          "price": 15.99,
-          "currency": "USD",
-          "formatted_price": "$15.99",
-          "delta": 0
-        },
-        {
           "item_key": "YouTube Music Family",
           "item_kind": "iap",
           "name": "YouTube Music Family",
           "price": 24.99,
           "currency": "USD",
           "formatted_price": "$24.99",
+          "delta": 0
+        },
+        {
+          "item_key": "YouTube Music#3",
+          "item_kind": "iap",
+          "name": "YouTube Music",
+          "price": 15.99,
+          "currency": "USD",
+          "formatted_price": "$15.99",
           "delta": 0
         },
         {
@@ -862,21 +862,21 @@
           "delta": 0
         },
         {
-          "item_key": "10个乐币",
-          "item_kind": "iap",
-          "name": "10个乐币",
-          "price": 1,
-          "currency": "CNY",
-          "formatted_price": "¥1.00",
-          "delta": 0
-        },
-        {
           "item_key": "超级会员连续包月#3",
           "item_kind": "iap",
           "name": "超级会员连续包月",
           "price": 30,
           "currency": "CNY",
           "formatted_price": "¥30.00",
+          "delta": 0
+        },
+        {
+          "item_key": "10个乐币",
+          "item_kind": "iap",
+          "name": "10个乐币",
+          "price": 1,
+          "currency": "CNY",
+          "formatted_price": "¥1.00",
           "delta": 0
         }
       ],
