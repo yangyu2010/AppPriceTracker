@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-01T06:30:54.195Z",
-  "data_ts": "2026-12-01T06:00:00Z",
+  "generated_at": "2026-12-01T08:30:59.139Z",
+  "data_ts": "2026-12-01T08:00:00Z",
   "display_timezone": "Asia/Shanghai",
   "apps": [
     {
@@ -38,10 +38,10 @@
           "item_key": "__app__",
           "item_kind": "app_price",
           "name": "Dark Reader for Safari",
-          "price": 4.99,
+          "price": 1.99,
           "currency": "USD",
-          "formatted_price": "$4.99",
-          "delta": 0
+          "formatted_price": "$1.99",
+          "delta": -3
         }
       ],
       "iap_status": "no_iap",
@@ -104,10 +104,10 @@
           "item_key": "__app__",
           "item_kind": "app_price",
           "name": "Dark Reader for Safari",
-          "price": 38,
+          "price": 15,
           "currency": "CNY",
-          "formatted_price": "¥38.00",
-          "delta": 0
+          "formatted_price": "¥15.00",
+          "delta": -23
         }
       ],
       "iap_status": "no_iap",
@@ -450,12 +450,12 @@
           "delta": 0
         },
         {
-          "item_key": "YouTube Red",
+          "item_key": "YouTube Premium Family#2",
           "item_kind": "iap",
-          "name": "YouTube Red",
-          "price": 20.99,
+          "name": "YouTube Premium Family",
+          "price": 34.99,
           "currency": "USD",
-          "formatted_price": "$20.99",
+          "formatted_price": "$34.99",
           "delta": 0
         }
       ],
