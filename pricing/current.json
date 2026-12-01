@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-01T08:30:59.139Z",
-  "data_ts": "2026-12-01T08:00:00Z",
+  "generated_at": "2026-12-01T10:30:50.268Z",
+  "data_ts": "2026-12-01T10:00:00Z",
   "display_timezone": "Asia/Shanghai",
   "apps": [
     {
@@ -38,10 +38,10 @@
           "item_key": "__app__",
           "item_kind": "app_price",
           "name": "Dark Reader for Safari",
-          "price": 1.99,
+          "price": 4.99,
           "currency": "USD",
-          "formatted_price": "$1.99",
-          "delta": -3
+          "formatted_price": "$4.99",
+          "delta": 3
         }
       ],
       "iap_status": "no_iap",
@@ -104,10 +104,10 @@
           "item_key": "__app__",
           "item_kind": "app_price",
           "name": "Dark Reader for Safari",
-          "price": 15,
+          "price": 38,
           "currency": "CNY",
-          "formatted_price": "¥15.00",
-          "delta": -23
+          "formatted_price": "¥38.00",
+          "delta": 23
         }
       ],
       "iap_status": "no_iap",
@@ -347,13 +347,22 @@
           "delta": 0
         },
         {
-          "item_key": "1000 Credits",
+          "item_key": "1250 Credits",
           "item_kind": "iap",
-          "name": "1000 Credits",
-          "price": 40,
+          "name": "1250 Credits",
+          "price": 50,
           "currency": "USD",
-          "formatted_price": "$40.00",
-          "delta": 0
+          "formatted_price": "$50.00",
+          "delta": null
+        },
+        {
+          "item_key": "375 Credits",
+          "item_kind": "iap",
+          "name": "375 Credits",
+          "price": 15,
+          "currency": "USD",
+          "formatted_price": "$15.00",
+          "delta": null
         }
       ],
       "iap_status": "ok",
@@ -732,21 +741,21 @@
           "delta": 0
         },
         {
-          "item_key": "汽水SVIP连续包月#2",
-          "item_kind": "iap",
-          "name": "汽水SVIP连续包月",
-          "price": 15,
-          "currency": "CNY",
-          "formatted_price": "¥15.00",
-          "delta": 0
-        },
-        {
           "item_key": "汽水VIP-连续包月优惠#2",
           "item_kind": "iap",
           "name": "汽水VIP-连续包月优惠",
           "price": 8,
           "currency": "CNY",
           "formatted_price": "¥8.00",
+          "delta": 0
+        },
+        {
+          "item_key": "汽水SVIP连续包月#2",
+          "item_kind": "iap",
+          "name": "汽水SVIP连续包月",
+          "price": 15,
+          "currency": "CNY",
+          "formatted_price": "¥15.00",
           "delta": 0
         },
         {
