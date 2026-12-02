@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-02T12:30:49.614Z",
-  "data_ts": "2026-12-02T12:00:00Z",
+  "generated_at": "2026-12-02T14:30:50.378Z",
+  "data_ts": "2026-12-02T14:00:00Z",
   "display_timezone": "Asia/Shanghai",
   "apps": [
     {
@@ -338,6 +338,15 @@
           "delta": 0
         },
         {
+          "item_key": "125 Credits",
+          "item_kind": "iap",
+          "name": "125 Credits",
+          "price": 5,
+          "currency": "USD",
+          "formatted_price": "$5.00",
+          "delta": null
+        },
+        {
           "item_key": "500 Credits",
           "item_kind": "iap",
           "name": "500 Credits",
@@ -353,15 +362,6 @@
           "price": 50,
           "currency": "USD",
           "formatted_price": "$50.00",
-          "delta": 0
-        },
-        {
-          "item_key": "375 Credits",
-          "item_kind": "iap",
-          "name": "375 Credits",
-          "price": 15,
-          "currency": "USD",
-          "formatted_price": "$15.00",
           "delta": 0
         }
       ],
