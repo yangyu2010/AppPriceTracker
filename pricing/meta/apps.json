@@ -14,7 +14,7 @@
     },
     "1443988620|us": {
       "name": "Quantumult X",
-      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c5/b7/e2/c5b7e22e-31ca-7d1d-5ef6-13cb7d300f8e/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/84/ae/50/84ae5055-dc8c-2f6e-cea6-8b543f72ae98/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
       "currency": "USD",
       "kind": "software"
     },
@@ -85,5 +85,5 @@
       "kind": "software"
     }
   },
-  "fetched_at": "2026-12-03T10:23:49.508Z"
+  "fetched_at": "2026-12-03T12:23:46.861Z"
 }
