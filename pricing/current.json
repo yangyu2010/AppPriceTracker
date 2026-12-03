@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T06:31:26.310Z",
-  "data_ts": "2026-12-03T06:00:00Z",
+  "generated_at": "2026-12-03T08:30:49.337Z",
+  "data_ts": "2026-12-03T08:00:00Z",
   "display_timezone": "Asia/Shanghai",
   "apps": [
     {
@@ -329,21 +329,21 @@
           "delta": 0
         },
         {
-          "item_key": "ChatGPT Pro 500",
-          "item_kind": "iap",
-          "name": "ChatGPT Pro 500",
-          "price": 500,
-          "currency": "USD",
-          "formatted_price": "$500.00",
-          "delta": 0
-        },
-        {
           "item_key": "125 Credits",
           "item_kind": "iap",
           "name": "125 Credits",
           "price": 5,
           "currency": "USD",
           "formatted_price": "$5.00",
+          "delta": 0
+        },
+        {
+          "item_key": "ChatGPT Pro 500",
+          "item_kind": "iap",
+          "name": "ChatGPT Pro 500",
+          "price": 500,
+          "currency": "USD",
+          "formatted_price": "$500.00",
           "delta": 0
         },
         {
@@ -459,12 +459,12 @@
           "delta": 0
         },
         {
-          "item_key": "YouTube Red",
+          "item_key": "YouTube Premium Family#2",
           "item_kind": "iap",
-          "name": "YouTube Red",
-          "price": 20.99,
+          "name": "YouTube Premium Family",
+          "price": 34.99,
           "currency": "USD",
-          "formatted_price": "$20.99",
+          "formatted_price": "$34.99",
           "delta": 0
         }
       ],
