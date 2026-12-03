@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T08:30:49.337Z",
-  "data_ts": "2026-12-03T08:00:00Z",
+  "generated_at": "2026-12-03T10:30:50.762Z",
+  "data_ts": "2026-12-03T10:00:00Z",
   "display_timezone": "Asia/Shanghai",
   "apps": [
     {
@@ -562,21 +562,21 @@
           "delta": 0
         },
         {
-          "item_key": "600 cp + One chance to Draw",
-          "item_kind": "iap",
-          "name": "600 cp + One chance to Draw",
-          "price": 8,
-          "currency": "CNY",
-          "formatted_price": "¥8.00",
-          "delta": 0
-        },
-        {
           "item_key": "扫描全能王高级帐户（一年）",
           "item_kind": "iap",
           "name": "扫描全能王高级帐户（一年）",
           "price": 298,
           "currency": "CNY",
           "formatted_price": "¥298.00",
+          "delta": 0
+        },
+        {
+          "item_key": "600 cp + One chance to Draw",
+          "item_kind": "iap",
+          "name": "600 cp + One chance to Draw",
+          "price": 8,
+          "currency": "CNY",
+          "formatted_price": "¥8.00",
           "delta": 0
         }
       ],
