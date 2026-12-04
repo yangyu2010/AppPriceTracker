@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T12:30:59.482Z",
-  "data_ts": "2026-12-04T12:00:00Z",
+  "generated_at": "2026-12-04T14:30:48.007Z",
+  "data_ts": "2026-12-04T14:00:00Z",
   "display_timezone": "Asia/Shanghai",
   "apps": [
     {
@@ -947,21 +947,21 @@
           "delta": 0
         },
         {
-          "item_key": "每日一元礼包",
-          "item_kind": "iap",
-          "name": "每日一元礼包",
-          "price": 1,
-          "currency": "CNY",
-          "formatted_price": "¥1.00",
-          "delta": 0
-        },
-        {
           "item_key": "680蛋币",
           "item_kind": "iap",
           "name": "680蛋币",
           "price": 68,
           "currency": "CNY",
           "formatted_price": "¥68.00",
+          "delta": 0
+        },
+        {
+          "item_key": "每日一元礼包",
+          "item_kind": "iap",
+          "name": "每日一元礼包",
+          "price": 1,
+          "currency": "CNY",
+          "formatted_price": "¥1.00",
           "delta": 0
         },
         {
