@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T06:30:49.515Z",
-  "data_ts": "2026-12-04T06:00:00Z",
+  "generated_at": "2026-12-04T08:35:20.235Z",
+  "data_ts": "2026-12-04T08:00:00Z",
   "display_timezone": "Asia/Shanghai",
   "apps": [
     {
@@ -253,13 +253,13 @@
           "delta": 0
         },
         {
-          "item_key": "Usage Credits (500)",
+          "item_key": "100 Credits",
           "item_kind": "iap",
-          "name": "Usage Credits (500)",
-          "price": 350,
+          "name": "100 Credits",
+          "price": 90,
           "currency": "USD",
-          "formatted_price": "$350.00",
-          "delta": 0
+          "formatted_price": "$90.00",
+          "delta": null
         }
       ],
       "iap_status": "ok",
@@ -459,12 +459,12 @@
           "delta": 0
         },
         {
-          "item_key": "YouTube Red",
+          "item_key": "YouTube Premium Family#2",
           "item_kind": "iap",
-          "name": "YouTube Red",
-          "price": 20.99,
+          "name": "YouTube Premium Family",
+          "price": 34.99,
           "currency": "USD",
-          "formatted_price": "$20.99",
+          "formatted_price": "$34.99",
           "delta": 0
         }
       ],
@@ -589,102 +589,12 @@
       "pricing": "free",
       "platform": "ios",
       "country": "cn",
-      "status": "ok",
-      "has_iap": true,
-      "items": [
-        {
-          "item_key": "连续包月黑胶VIP",
-          "item_kind": "iap",
-          "name": "连续包月黑胶VIP",
-          "price": 15,
-          "currency": "CNY",
-          "formatted_price": "¥15.00",
-          "delta": 0
-        },
-        {
-          "item_key": "连续包月黑胶VIP#2",
-          "item_kind": "iap",
-          "name": "连续包月黑胶VIP",
-          "price": 15,
-          "currency": "CNY",
-          "formatted_price": "¥15.00",
-          "delta": 0
-        },
-        {
-          "item_key": "黑胶VIP连续包月",
-          "item_kind": "iap",
-          "name": "黑胶VIP连续包月",
-          "price": 15,
-          "currency": "CNY",
-          "formatted_price": "¥15.00",
-          "delta": 0
-        },
-        {
-          "item_key": "黑胶VIP连续包月(新客专享)",
-          "item_kind": "iap",
-          "name": "黑胶VIP连续包月(新客专享)",
-          "price": 15,
-          "currency": "CNY",
-          "formatted_price": "¥15.00",
-          "delta": 0
-        },
-        {
-          "item_key": "连续包月音乐包",
-          "item_kind": "iap",
-          "name": "连续包月音乐包",
-          "price": 8,
-          "currency": "CNY",
-          "formatted_price": "¥8.00",
-          "delta": 0
-        },
-        {
-          "item_key": "连续包月黑胶VIP促销",
-          "item_kind": "iap",
-          "name": "连续包月黑胶VIP促销",
-          "price": 15,
-          "currency": "CNY",
-          "formatted_price": "¥15.00",
-          "delta": 0
-        },
-        {
-          "item_key": "黑胶VIP连续包月#2",
-          "item_kind": "iap",
-          "name": "黑胶VIP连续包月",
-          "price": 15,
-          "currency": "CNY",
-          "formatted_price": "¥15.00",
-          "delta": 0
-        },
-        {
-          "item_key": "黑胶VIP首月5元",
-          "item_kind": "iap",
-          "name": "黑胶VIP首月5元",
-          "price": 12,
-          "currency": "CNY",
-          "formatted_price": "¥12.00",
-          "delta": 0
-        },
-        {
-          "item_key": "黑胶VIP连续包月#3",
-          "item_kind": "iap",
-          "name": "黑胶VIP连续包月",
-          "price": 15,
-          "currency": "CNY",
-          "formatted_price": "¥15.00",
-          "delta": 0
-        },
-        {
-          "item_key": "黑胶VIP连续包月#4",
-          "item_kind": "iap",
-          "name": "黑胶VIP连续包月",
-          "price": 15,
-          "currency": "CNY",
-          "formatted_price": "¥15.00",
-          "delta": 0
-        }
-      ],
-      "iap_status": "ok",
-      "locale_fallback": false
+      "status": "error",
+      "has_iap": false,
+      "items": [],
+      "iap_status": "error",
+      "locale_fallback": false,
+      "error": "HTTP 429"
     },
     {
       "app_id": "1605585211",
