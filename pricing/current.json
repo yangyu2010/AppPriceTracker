@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T00:30:47.487Z",
-  "data_ts": "2026-12-05T00:00:00Z",
+  "generated_at": "2026-12-05T02:31:16.787Z",
+  "data_ts": "2026-12-05T02:00:00Z",
   "display_timezone": "Asia/Shanghai",
   "apps": [
     {
@@ -320,21 +320,21 @@
           "delta": 0
         },
         {
-          "item_key": "ChatGPT Plus#2",
-          "item_kind": "iap",
-          "name": "ChatGPT Plus",
-          "price": 200,
-          "currency": "USD",
-          "formatted_price": "$200.00",
-          "delta": 0
-        },
-        {
           "item_key": "125 Credits",
           "item_kind": "iap",
           "name": "125 Credits",
           "price": 5,
           "currency": "USD",
           "formatted_price": "$5.00",
+          "delta": 0
+        },
+        {
+          "item_key": "ChatGPT Plus#2",
+          "item_kind": "iap",
+          "name": "ChatGPT Plus",
+          "price": 200,
+          "currency": "USD",
+          "formatted_price": "$200.00",
           "delta": 0
         },
         {
