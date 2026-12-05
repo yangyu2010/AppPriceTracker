@@ -1131,3 +1131,7 @@
 {"event":"appeared","ts":"2026-12-04T10:00:00Z","country":"cn","app_id":"590338362","item_key":"黑胶VIP首月5元","kind":"iap","old_price":null,"new_price":12}
 {"event":"appeared","ts":"2026-12-04T10:00:00Z","country":"cn","app_id":"590338362","item_key":"黑胶VIP连续包月#3","kind":"iap","old_price":null,"new_price":15}
 {"event":"appeared","ts":"2026-12-04T10:00:00Z","country":"cn","app_id":"590338362","item_key":"黑胶VIP连续包月#4","kind":"iap","old_price":null,"new_price":15}
+{"event":"appeared","ts":"2026-12-05T04:00:00Z","country":"us","app_id":"1017492454","item_key":"YouTube Red","kind":"iap","old_price":null,"new_price":20.99}
+{"event":"disappeared","ts":"2026-12-05T04:00:00Z","country":"us","app_id":"1017492454","item_key":"YouTube Premium Family#2","kind":"iap","old_price":34.99,"new_price":null}
+{"event":"price_change","ts":"2026-12-05T04:00:00Z","country":"cn","app_id":"388624839","item_key":"CamScanner Premium","kind":"iap","old_price":30,"new_price":343}
+{"event":"price_change","ts":"2026-12-05T04:00:00Z","country":"cn","app_id":"388624839","item_key":"CamScanner Premium#2","kind":"iap","old_price":328,"new_price":343}
