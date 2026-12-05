@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T08:31:16.317Z",
-  "data_ts": "2026-12-05T08:00:00Z",
+  "generated_at": "2026-12-05T10:31:16.610Z",
+  "data_ts": "2026-12-05T10:00:00Z",
   "display_timezone": "Asia/Shanghai",
   "apps": [
     {
@@ -22,8 +22,8 @@
           "delta": 0
         }
       ],
-      "iap_status": "error",
-      "locale_fallback": false
+      "iap_status": "no_iap",
+      "locale_fallback": true
     },
     {
       "app_id": "1438243180",
