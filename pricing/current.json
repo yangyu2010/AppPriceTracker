@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T04:30:47.383Z",
-  "data_ts": "2026-12-05T04:00:00Z",
+  "generated_at": "2026-12-05T06:31:56.788Z",
+  "data_ts": "2026-12-05T06:00:00Z",
   "display_timezone": "Asia/Shanghai",
   "apps": [
     {
@@ -374,102 +374,12 @@
       "pricing": "free",
       "platform": "ios",
       "country": "us",
-      "status": "ok",
-      "has_iap": true,
-      "items": [
-        {
-          "item_key": "YouTube Music",
-          "item_kind": "iap",
-          "name": "YouTube Music",
-          "price": 15.99,
-          "currency": "USD",
-          "formatted_price": "$15.99",
-          "delta": 0
-        },
-        {
-          "item_key": "YouTube Music#2",
-          "item_kind": "iap",
-          "name": "YouTube Music",
-          "price": 15.99,
-          "currency": "USD",
-          "formatted_price": "$15.99",
-          "delta": 0
-        },
-        {
-          "item_key": "YouTube Premium",
-          "item_kind": "iap",
-          "name": "YouTube Premium",
-          "price": 20.99,
-          "currency": "USD",
-          "formatted_price": "$20.99",
-          "delta": 0
-        },
-        {
-          "item_key": "YouTube Premium#2",
-          "item_kind": "iap",
-          "name": "YouTube Premium",
-          "price": 20.99,
-          "currency": "USD",
-          "formatted_price": "$20.99",
-          "delta": 0
-        },
-        {
-          "item_key": "YouTube Music#3",
-          "item_kind": "iap",
-          "name": "YouTube Music",
-          "price": 15.99,
-          "currency": "USD",
-          "formatted_price": "$15.99",
-          "delta": 0
-        },
-        {
-          "item_key": "YouTube Music Family",
-          "item_kind": "iap",
-          "name": "YouTube Music Family",
-          "price": 24.99,
-          "currency": "USD",
-          "formatted_price": "$24.99",
-          "delta": 0
-        },
-        {
-          "item_key": "YouTube Premium#3",
-          "item_kind": "iap",
-          "name": "YouTube Premium",
-          "price": 20.99,
-          "currency": "USD",
-          "formatted_price": "$20.99",
-          "delta": 0
-        },
-        {
-          "item_key": "YouTube Music Family#2",
-          "item_kind": "iap",
-          "name": "YouTube Music Family",
-          "price": 24.99,
-          "currency": "USD",
-          "formatted_price": "$24.99",
-          "delta": 0
-        },
-        {
-          "item_key": "YouTube Premium Family",
-          "item_kind": "iap",
-          "name": "YouTube Premium Family",
-          "price": 34.99,
-          "currency": "USD",
-          "formatted_price": "$34.99",
-          "delta": 0
-        },
-        {
-          "item_key": "YouTube Red",
-          "item_kind": "iap",
-          "name": "YouTube Red",
-          "price": 20.99,
-          "currency": "USD",
-          "formatted_price": "$20.99",
-          "delta": 0
-        }
-      ],
-      "iap_status": "ok",
-      "locale_fallback": false
+      "status": "error",
+      "has_iap": false,
+      "items": [],
+      "iap_status": "error",
+      "locale_fallback": false,
+      "error": "HTTP 429"
     },
     {
       "app_id": "388624839",
@@ -490,12 +400,39 @@
           "delta": 0
         },
         {
-          "item_key": "扫描全能王高级帐户（一年）",
+          "item_key": "CamScanner Premium",
           "item_kind": "iap",
-          "name": "扫描全能王高级帐户（一年）",
-          "price": 298,
+          "name": "CamScanner Premium",
+          "price": 30,
           "currency": "CNY",
-          "formatted_price": "¥298.00",
+          "formatted_price": "¥30.00",
+          "delta": -313
+        },
+        {
+          "item_key": "CamScanner Premium#2",
+          "item_kind": "iap",
+          "name": "CamScanner Premium",
+          "price": 328,
+          "currency": "CNY",
+          "formatted_price": "¥328.00",
+          "delta": -15
+        },
+        {
+          "item_key": "One-page Fax",
+          "item_kind": "iap",
+          "name": "One-page Fax",
+          "price": 8,
+          "currency": "CNY",
+          "formatted_price": "¥8.00",
+          "delta": 0
+        },
+        {
+          "item_key": "3000 C-Points",
+          "item_kind": "iap",
+          "name": "3000 C-Points",
+          "price": 38,
+          "currency": "CNY",
+          "formatted_price": "¥38.00",
           "delta": 0
         },
         {
@@ -508,22 +445,13 @@
           "delta": 0
         },
         {
-          "item_key": "CamScanner Premium",
+          "item_key": "Ten-page Fax",
           "item_kind": "iap",
-          "name": "CamScanner Premium",
-          "price": 343,
+          "name": "Ten-page Fax",
+          "price": 58,
           "currency": "CNY",
-          "formatted_price": "¥343.00",
-          "delta": 313
-        },
-        {
-          "item_key": "CamScanner Premium#2",
-          "item_kind": "iap",
-          "name": "CamScanner Premium",
-          "price": 343,
-          "currency": "CNY",
-          "formatted_price": "¥343.00",
-          "delta": 15
+          "formatted_price": "¥58.00",
+          "delta": 0
         },
         {
           "item_key": "CamScanner Premium#3",
@@ -553,30 +481,12 @@
           "delta": 0
         },
         {
-          "item_key": "3000 C-Points",
+          "item_key": "扫描全能王高级帐户（一年）",
           "item_kind": "iap",
-          "name": "3000 C-Points",
-          "price": 38,
+          "name": "扫描全能王高级帐户（一年）",
+          "price": 298,
           "currency": "CNY",
-          "formatted_price": "¥38.00",
-          "delta": 0
-        },
-        {
-          "item_key": "Ten-page Fax",
-          "item_kind": "iap",
-          "name": "Ten-page Fax",
-          "price": 58,
-          "currency": "CNY",
-          "formatted_price": "¥58.00",
-          "delta": 0
-        },
-        {
-          "item_key": "One-page Fax",
-          "item_kind": "iap",
-          "name": "One-page Fax",
-          "price": 8,
-          "currency": "CNY",
-          "formatted_price": "¥8.00",
+          "formatted_price": "¥298.00",
           "delta": 0
         }
       ],
