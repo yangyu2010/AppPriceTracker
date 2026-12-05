@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T06:31:56.788Z",
-  "data_ts": "2026-12-05T06:00:00Z",
+  "generated_at": "2026-12-05T08:31:16.317Z",
+  "data_ts": "2026-12-05T08:00:00Z",
   "display_timezone": "Asia/Shanghai",
   "apps": [
     {
@@ -22,8 +22,8 @@
           "delta": 0
         }
       ],
-      "iap_status": "no_iap",
-      "locale_fallback": true
+      "iap_status": "error",
+      "locale_fallback": false
     },
     {
       "app_id": "1438243180",
@@ -320,21 +320,21 @@
           "delta": 0
         },
         {
-          "item_key": "ChatGPT Plus#2",
-          "item_kind": "iap",
-          "name": "ChatGPT Plus",
-          "price": 200,
-          "currency": "USD",
-          "formatted_price": "$200.00",
-          "delta": 0
-        },
-        {
           "item_key": "125 Credits",
           "item_kind": "iap",
           "name": "125 Credits",
           "price": 5,
           "currency": "USD",
           "formatted_price": "$5.00",
+          "delta": 0
+        },
+        {
+          "item_key": "ChatGPT Plus#2",
+          "item_kind": "iap",
+          "name": "ChatGPT Plus",
+          "price": 200,
+          "currency": "USD",
+          "formatted_price": "$200.00",
           "delta": 0
         },
         {
@@ -374,12 +374,102 @@
       "pricing": "free",
       "platform": "ios",
       "country": "us",
-      "status": "error",
-      "has_iap": false,
-      "items": [],
-      "iap_status": "error",
-      "locale_fallback": false,
-      "error": "HTTP 429"
+      "status": "ok",
+      "has_iap": true,
+      "items": [
+        {
+          "item_key": "YouTube Music",
+          "item_kind": "iap",
+          "name": "YouTube Music",
+          "price": 15.99,
+          "currency": "USD",
+          "formatted_price": "$15.99",
+          "delta": 0
+        },
+        {
+          "item_key": "YouTube Music#2",
+          "item_kind": "iap",
+          "name": "YouTube Music",
+          "price": 15.99,
+          "currency": "USD",
+          "formatted_price": "$15.99",
+          "delta": 0
+        },
+        {
+          "item_key": "YouTube Premium",
+          "item_kind": "iap",
+          "name": "YouTube Premium",
+          "price": 20.99,
+          "currency": "USD",
+          "formatted_price": "$20.99",
+          "delta": 0
+        },
+        {
+          "item_key": "YouTube Premium#2",
+          "item_kind": "iap",
+          "name": "YouTube Premium",
+          "price": 20.99,
+          "currency": "USD",
+          "formatted_price": "$20.99",
+          "delta": 0
+        },
+        {
+          "item_key": "YouTube Music#3",
+          "item_kind": "iap",
+          "name": "YouTube Music",
+          "price": 15.99,
+          "currency": "USD",
+          "formatted_price": "$15.99",
+          "delta": 0
+        },
+        {
+          "item_key": "YouTube Music Family",
+          "item_kind": "iap",
+          "name": "YouTube Music Family",
+          "price": 24.99,
+          "currency": "USD",
+          "formatted_price": "$24.99",
+          "delta": 0
+        },
+        {
+          "item_key": "YouTube Premium#3",
+          "item_kind": "iap",
+          "name": "YouTube Premium",
+          "price": 20.99,
+          "currency": "USD",
+          "formatted_price": "$20.99",
+          "delta": 0
+        },
+        {
+          "item_key": "YouTube Music Family#2",
+          "item_kind": "iap",
+          "name": "YouTube Music Family",
+          "price": 24.99,
+          "currency": "USD",
+          "formatted_price": "$24.99",
+          "delta": 0
+        },
+        {
+          "item_key": "YouTube Premium Family",
+          "item_kind": "iap",
+          "name": "YouTube Premium Family",
+          "price": 34.99,
+          "currency": "USD",
+          "formatted_price": "$34.99",
+          "delta": 0
+        },
+        {
+          "item_key": "YouTube Premium Family#2",
+          "item_kind": "iap",
+          "name": "YouTube Premium Family",
+          "price": 34.99,
+          "currency": "USD",
+          "formatted_price": "$34.99",
+          "delta": 0
+        }
+      ],
+      "iap_status": "ok",
+      "locale_fallback": false
     },
     {
       "app_id": "388624839",
@@ -406,7 +496,7 @@
           "price": 30,
           "currency": "CNY",
           "formatted_price": "¥30.00",
-          "delta": -313
+          "delta": 0
         },
         {
           "item_key": "CamScanner Premium#2",
@@ -415,7 +505,7 @@
           "price": 328,
           "currency": "CNY",
           "formatted_price": "¥328.00",
-          "delta": -15
+          "delta": 0
         },
         {
           "item_key": "One-page Fax",
