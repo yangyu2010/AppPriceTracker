@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T12:30:56.661Z",
-  "data_ts": "2026-12-06T12:00:00Z",
+  "generated_at": "2026-12-06T14:30:48.623Z",
+  "data_ts": "2026-12-06T14:00:00Z",
   "display_timezone": "Asia/Shanghai",
   "apps": [
     {
@@ -302,21 +302,21 @@
           "delta": 0
         },
         {
-          "item_key": "100 Credits",
-          "item_kind": "iap",
-          "name": "100 Credits",
-          "price": 4,
-          "currency": "USD",
-          "formatted_price": "$4.00",
-          "delta": 0
-        },
-        {
           "item_key": "ChatGPT Pro 200",
           "item_kind": "iap",
           "name": "ChatGPT Pro 200",
           "price": 200,
           "currency": "USD",
           "formatted_price": "$200.00",
+          "delta": 0
+        },
+        {
+          "item_key": "100 Credits",
+          "item_kind": "iap",
+          "name": "100 Credits",
+          "price": 4,
+          "currency": "USD",
+          "formatted_price": "$4.00",
           "delta": 0
         },
         {
@@ -338,21 +338,21 @@
           "delta": 0
         },
         {
-          "item_key": "ChatGPT Pro 500",
-          "item_kind": "iap",
-          "name": "ChatGPT Pro 500",
-          "price": 500,
-          "currency": "USD",
-          "formatted_price": "$500.00",
-          "delta": 0
-        },
-        {
           "item_key": "500 Credits",
           "item_kind": "iap",
           "name": "500 Credits",
           "price": 20,
           "currency": "USD",
           "formatted_price": "$20.00",
+          "delta": 0
+        },
+        {
+          "item_key": "ChatGPT Pro 500",
+          "item_kind": "iap",
+          "name": "ChatGPT Pro 500",
+          "price": 500,
+          "currency": "USD",
+          "formatted_price": "$500.00",
           "delta": 0
         },
         {
@@ -871,21 +871,21 @@
           "delta": 0
         },
         {
-          "item_key": "超级会员连续包月#3",
-          "item_kind": "iap",
-          "name": "超级会员连续包月",
-          "price": 30,
-          "currency": "CNY",
-          "formatted_price": "¥30.00",
-          "delta": 0
-        },
-        {
           "item_key": "10个乐币",
           "item_kind": "iap",
           "name": "10个乐币",
           "price": 1,
           "currency": "CNY",
           "formatted_price": "¥1.00",
+          "delta": 0
+        },
+        {
+          "item_key": "超级会员连续包月#3",
+          "item_kind": "iap",
+          "name": "超级会员连续包月",
+          "price": 30,
+          "currency": "CNY",
+          "formatted_price": "¥30.00",
           "delta": 0
         }
       ],
