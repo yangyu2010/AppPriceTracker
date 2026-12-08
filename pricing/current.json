@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T08:30:52.306Z",
-  "data_ts": "2026-12-08T08:00:00Z",
+  "generated_at": "2026-12-08T10:30:49.661Z",
+  "data_ts": "2026-12-08T10:00:00Z",
   "display_timezone": "Asia/Shanghai",
   "apps": [
     {
@@ -244,21 +244,21 @@
           "delta": 0
         },
         {
-          "item_key": "Usage Credits (50)",
-          "item_kind": "iap",
-          "name": "Usage Credits (50)",
-          "price": 45,
-          "currency": "USD",
-          "formatted_price": "$45.00",
-          "delta": 0
-        },
-        {
           "item_key": "100 Credits",
           "item_kind": "iap",
           "name": "100 Credits",
           "price": 90,
           "currency": "USD",
           "formatted_price": "$90.00",
+          "delta": 0
+        },
+        {
+          "item_key": "Usage Credits (50)",
+          "item_kind": "iap",
+          "name": "Usage Credits (50)",
+          "price": 45,
+          "currency": "USD",
+          "formatted_price": "$45.00",
           "delta": 0
         }
       ],
@@ -459,12 +459,12 @@
           "delta": 0
         },
         {
-          "item_key": "YouTube Red",
+          "item_key": "YouTube Premium Family#2",
           "item_kind": "iap",
-          "name": "YouTube Red",
-          "price": 20.99,
+          "name": "YouTube Premium Family",
+          "price": 34.99,
           "currency": "USD",
-          "formatted_price": "$20.99",
+          "formatted_price": "$34.99",
           "delta": 0
         }
       ],
