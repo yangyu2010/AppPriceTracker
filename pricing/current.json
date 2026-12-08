@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T20:30:49.440Z",
-  "data_ts": "2026-12-08T20:00:00Z",
+  "generated_at": "2026-12-08T22:30:50.792Z",
+  "data_ts": "2026-12-08T22:00:00Z",
   "display_timezone": "Asia/Shanghai",
   "apps": [
     {
@@ -217,21 +217,21 @@
           "delta": 0
         },
         {
-          "item_key": "Usage Credits (100)",
-          "item_kind": "iap",
-          "name": "Usage Credits (100)",
-          "price": 90,
-          "currency": "USD",
-          "formatted_price": "$90.00",
-          "delta": 0
-        },
-        {
           "item_key": "20 Credits",
           "item_kind": "iap",
           "name": "20 Credits",
           "price": 20,
           "currency": "USD",
           "formatted_price": "$20.00",
+          "delta": 0
+        },
+        {
+          "item_key": "Usage Credits (100)",
+          "item_kind": "iap",
+          "name": "Usage Credits (100)",
+          "price": 90,
+          "currency": "USD",
+          "formatted_price": "$90.00",
           "delta": 0
         },
         {
@@ -414,21 +414,21 @@
           "delta": 0
         },
         {
-          "item_key": "YouTube Music#3",
-          "item_kind": "iap",
-          "name": "YouTube Music",
-          "price": 15.99,
-          "currency": "USD",
-          "formatted_price": "$15.99",
-          "delta": 0
-        },
-        {
           "item_key": "YouTube Music Family",
           "item_kind": "iap",
           "name": "YouTube Music Family",
           "price": 24.99,
           "currency": "USD",
           "formatted_price": "$24.99",
+          "delta": 0
+        },
+        {
+          "item_key": "YouTube Music#3",
+          "item_kind": "iap",
+          "name": "YouTube Music",
+          "price": 15.99,
+          "currency": "USD",
+          "formatted_price": "$15.99",
           "delta": 0
         },
         {
