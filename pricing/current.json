@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T02:30:51.312Z",
-  "data_ts": "2026-12-08T02:00:00Z",
+  "generated_at": "2026-12-08T04:30:46.103Z",
+  "data_ts": "2026-12-08T04:00:00Z",
   "display_timezone": "Asia/Shanghai",
   "apps": [
     {
@@ -226,21 +226,21 @@
           "delta": 0
         },
         {
-          "item_key": "Usage Credits (250)",
-          "item_kind": "iap",
-          "name": "Usage Credits (250)",
-          "price": 200,
-          "currency": "USD",
-          "formatted_price": "$200.00",
-          "delta": 0
-        },
-        {
           "item_key": "20 Credits",
           "item_kind": "iap",
           "name": "20 Credits",
           "price": 20,
           "currency": "USD",
           "formatted_price": "$20.00",
+          "delta": 0
+        },
+        {
+          "item_key": "Usage Credits (250)",
+          "item_kind": "iap",
+          "name": "Usage Credits (250)",
+          "price": 200,
+          "currency": "USD",
+          "formatted_price": "$200.00",
           "delta": 0
         },
         {
@@ -414,21 +414,21 @@
           "delta": 0
         },
         {
-          "item_key": "YouTube Music Family",
-          "item_kind": "iap",
-          "name": "YouTube Music Family",
-          "price": 24.99,
-          "currency": "USD",
-          "formatted_price": "$24.99",
-          "delta": 0
-        },
-        {
           "item_key": "YouTube Music#3",
           "item_kind": "iap",
           "name": "YouTube Music",
           "price": 15.99,
           "currency": "USD",
           "formatted_price": "$15.99",
+          "delta": 0
+        },
+        {
+          "item_key": "YouTube Music Family",
+          "item_kind": "iap",
+          "name": "YouTube Music Family",
+          "price": 24.99,
+          "currency": "USD",
+          "formatted_price": "$24.99",
           "delta": 0
         },
         {
@@ -459,12 +459,12 @@
           "delta": 0
         },
         {
-          "item_key": "YouTube Premium Family#2",
+          "item_key": "YouTube Red",
           "item_kind": "iap",
-          "name": "YouTube Premium Family",
-          "price": 34.99,
+          "name": "YouTube Red",
+          "price": 20.99,
           "currency": "USD",
-          "formatted_price": "$34.99",
+          "formatted_price": "$20.99",
           "delta": 0
         }
       ],
@@ -871,21 +871,21 @@
           "delta": 0
         },
         {
-          "item_key": "超级会员连续包月#3",
-          "item_kind": "iap",
-          "name": "超级会员连续包月",
-          "price": 30,
-          "currency": "CNY",
-          "formatted_price": "¥30.00",
-          "delta": 0
-        },
-        {
           "item_key": "10个乐币",
           "item_kind": "iap",
           "name": "10个乐币",
           "price": 1,
           "currency": "CNY",
           "formatted_price": "¥1.00",
+          "delta": 0
+        },
+        {
+          "item_key": "超级会员连续包月#3",
+          "item_kind": "iap",
+          "name": "超级会员连续包月",
+          "price": 30,
+          "currency": "CNY",
+          "formatted_price": "¥30.00",
           "delta": 0
         }
       ],
