@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07T22:30:48.043Z",
-  "data_ts": "2026-12-07T22:00:00Z",
+  "generated_at": "2026-12-08T00:32:22.233Z",
+  "data_ts": "2026-12-08T00:00:00Z",
   "display_timezone": "Asia/Shanghai",
   "apps": [
     {
@@ -66,8 +66,8 @@
           "delta": 0
         }
       ],
-      "iap_status": "no_iap",
-      "locale_fallback": true
+      "iap_status": "error",
+      "locale_fallback": false
     },
     {
       "app_id": "545519333",
@@ -110,8 +110,8 @@
           "delta": 0
         }
       ],
-      "iap_status": "no_iap",
-      "locale_fallback": true
+      "iap_status": "error",
+      "locale_fallback": false
     },
     {
       "app_id": "1091189122",
@@ -250,7 +250,7 @@
           "price": 20,
           "currency": "USD",
           "formatted_price": "$20.00",
-          "delta": null
+          "delta": 0
         },
         {
           "item_key": "100 Credits",
