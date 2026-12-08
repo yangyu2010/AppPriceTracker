@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T00:32:22.233Z",
-  "data_ts": "2026-12-08T00:00:00Z",
+  "generated_at": "2026-12-08T02:30:51.312Z",
+  "data_ts": "2026-12-08T02:00:00Z",
   "display_timezone": "Asia/Shanghai",
   "apps": [
     {
@@ -66,8 +66,8 @@
           "delta": 0
         }
       ],
-      "iap_status": "error",
-      "locale_fallback": false
+      "iap_status": "no_iap",
+      "locale_fallback": true
     },
     {
       "app_id": "545519333",
@@ -110,8 +110,8 @@
           "delta": 0
         }
       ],
-      "iap_status": "error",
-      "locale_fallback": false
+      "iap_status": "no_iap",
+      "locale_fallback": true
     },
     {
       "app_id": "1091189122",
@@ -235,21 +235,21 @@
           "delta": 0
         },
         {
-          "item_key": "Usage Credits (50)",
-          "item_kind": "iap",
-          "name": "Usage Credits (50)",
-          "price": 45,
-          "currency": "USD",
-          "formatted_price": "$45.00",
-          "delta": 0
-        },
-        {
           "item_key": "20 Credits",
           "item_kind": "iap",
           "name": "20 Credits",
           "price": 20,
           "currency": "USD",
           "formatted_price": "$20.00",
+          "delta": 0
+        },
+        {
+          "item_key": "Usage Credits (50)",
+          "item_kind": "iap",
+          "name": "Usage Credits (50)",
+          "price": 45,
+          "currency": "USD",
+          "formatted_price": "$45.00",
           "delta": 0
         },
         {
@@ -871,21 +871,21 @@
           "delta": 0
         },
         {
-          "item_key": "10个乐币",
-          "item_kind": "iap",
-          "name": "10个乐币",
-          "price": 1,
-          "currency": "CNY",
-          "formatted_price": "¥1.00",
-          "delta": 0
-        },
-        {
           "item_key": "超级会员连续包月#3",
           "item_kind": "iap",
           "name": "超级会员连续包月",
           "price": 30,
           "currency": "CNY",
           "formatted_price": "¥30.00",
+          "delta": 0
+        },
+        {
+          "item_key": "10个乐币",
+          "item_kind": "iap",
+          "name": "10个乐币",
+          "price": 1,
+          "currency": "CNY",
+          "formatted_price": "¥1.00",
           "delta": 0
         }
       ],
