@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-09T12:31:17.637Z",
-  "data_ts": "2026-12-09T12:00:00Z",
+  "generated_at": "2026-12-09T14:30:54.220Z",
+  "data_ts": "2026-12-09T14:00:00Z",
   "display_timezone": "Asia/Shanghai",
   "apps": [
     {
@@ -459,12 +459,12 @@
           "delta": 0
         },
         {
-          "item_key": "YouTube Red",
+          "item_key": "YouTube Premium Family#2",
           "item_kind": "iap",
-          "name": "YouTube Red",
-          "price": 20.99,
+          "name": "YouTube Premium Family",
+          "price": 34.99,
           "currency": "USD",
-          "formatted_price": "$20.99",
+          "formatted_price": "$34.99",
           "delta": 0
         }
       ],
@@ -535,21 +535,21 @@
           "delta": 0
         },
         {
-          "item_key": "Ten-page Fax",
-          "item_kind": "iap",
-          "name": "Ten-page Fax",
-          "price": 58,
-          "currency": "CNY",
-          "formatted_price": "¥58.00",
-          "delta": 0
-        },
-        {
           "item_key": "CamScanner Premium#3",
           "item_kind": "iap",
           "name": "CamScanner Premium",
           "price": 343,
           "currency": "CNY",
           "formatted_price": "¥343.00",
+          "delta": 0
+        },
+        {
+          "item_key": "Ten-page Fax",
+          "item_kind": "iap",
+          "name": "Ten-page Fax",
+          "price": 58,
+          "currency": "CNY",
+          "formatted_price": "¥58.00",
           "delta": 0
         },
         {
