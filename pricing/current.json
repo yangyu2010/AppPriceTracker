@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T06:30:57.164Z",
-  "data_ts": "2026-12-10T06:00:00Z",
+  "generated_at": "2026-12-10T08:31:18.284Z",
+  "data_ts": "2026-12-10T08:00:00Z",
   "display_timezone": "Asia/Shanghai",
   "apps": [
     {
@@ -199,21 +199,21 @@
           "delta": 0
         },
         {
-          "item_key": "Usage Credits (20)",
-          "item_kind": "iap",
-          "name": "Usage Credits (20)",
-          "price": 20,
-          "currency": "USD",
-          "formatted_price": "$20.00",
-          "delta": 0
-        },
-        {
           "item_key": "Claude Pro - Annual",
           "item_kind": "iap",
           "name": "Claude Pro - Annual",
           "price": 214.99,
           "currency": "USD",
           "formatted_price": "$214.99",
+          "delta": 0
+        },
+        {
+          "item_key": "Usage Credits (20)",
+          "item_kind": "iap",
+          "name": "Usage Credits (20)",
+          "price": 20,
+          "currency": "USD",
+          "formatted_price": "$20.00",
           "delta": 0
         },
         {
@@ -490,34 +490,7 @@
           "delta": 0
         },
         {
-          "item_key": "CamScanner Premium Account 1-month subscription",
-          "item_kind": "iap",
-          "name": "CamScanner Premium Account 1-month subscription",
-          "price": 38,
-          "currency": "CNY",
-          "formatted_price": "¥38.00",
-          "delta": null
-        },
-        {
-          "item_key": "CamScanner Premium Account 1-year subscription",
-          "item_kind": "iap",
-          "name": "CamScanner Premium Account 1-year subscription",
-          "price": 328,
-          "currency": "CNY",
-          "formatted_price": "¥328.00",
-          "delta": null
-        },
-        {
           "item_key": "CamScanner Premium",
-          "item_kind": "iap",
-          "name": "CamScanner Premium",
-          "price": 328,
-          "currency": "CNY",
-          "formatted_price": "¥328.00",
-          "delta": 298
-        },
-        {
-          "item_key": "CamScanner Premium#2",
           "item_kind": "iap",
           "name": "CamScanner Premium",
           "price": 30,
@@ -526,12 +499,48 @@
           "delta": -298
         },
         {
+          "item_key": "CamScanner Premium#2",
+          "item_kind": "iap",
+          "name": "CamScanner Premium",
+          "price": 328,
+          "currency": "CNY",
+          "formatted_price": "¥328.00",
+          "delta": 298
+        },
+        {
           "item_key": "One-page Fax",
           "item_kind": "iap",
           "name": "One-page Fax",
           "price": 8,
           "currency": "CNY",
           "formatted_price": "¥8.00",
+          "delta": 0
+        },
+        {
+          "item_key": "3000 C-Points",
+          "item_kind": "iap",
+          "name": "3000 C-Points",
+          "price": 38,
+          "currency": "CNY",
+          "formatted_price": "¥38.00",
+          "delta": 0
+        },
+        {
+          "item_key": "扫描全能王高级帐户（一个月）",
+          "item_kind": "iap",
+          "name": "扫描全能王高级帐户（一个月）",
+          "price": 48,
+          "currency": "CNY",
+          "formatted_price": "¥48.00",
+          "delta": 0
+        },
+        {
+          "item_key": "CamScanner Premium#3",
+          "item_kind": "iap",
+          "name": "CamScanner Premium",
+          "price": 343,
+          "currency": "CNY",
+          "formatted_price": "¥343.00",
           "delta": 0
         },
         {
@@ -544,9 +553,9 @@
           "delta": 0
         },
         {
-          "item_key": "3000 C-Points",
+          "item_key": "3000 cp + Six chance to Draw",
           "item_kind": "iap",
-          "name": "3000 C-Points",
+          "name": "3000 cp + Six chance to Draw",
           "price": 38,
           "currency": "CNY",
           "formatted_price": "¥38.00",
@@ -562,16 +571,7 @@
           "delta": 0
         },
         {
-          "item_key": "3000 cp + Six chance to Draw",
-          "item_kind": "iap",
-          "name": "3000 cp + Six chance to Draw",
-          "price": 38,
-          "currency": "CNY",
-          "formatted_price": "¥38.00",
-          "delta": 0
-        },
-        {
-          "item_key": "CamScanner Premium#3",
+          "item_key": "CamScanner Premium#4",
           "item_kind": "iap",
           "name": "CamScanner Premium",
           "price": 343,
