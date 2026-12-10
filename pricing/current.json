@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T08:31:18.284Z",
-  "data_ts": "2026-12-10T08:00:00Z",
+  "generated_at": "2026-12-10T10:30:51.828Z",
+  "data_ts": "2026-12-10T10:00:00Z",
   "display_timezone": "Asia/Shanghai",
   "apps": [
     {
@@ -496,7 +496,7 @@
           "price": 30,
           "currency": "CNY",
           "formatted_price": "¥30.00",
-          "delta": -298
+          "delta": 0
         },
         {
           "item_key": "CamScanner Premium#2",
@@ -505,7 +505,7 @@
           "price": 328,
           "currency": "CNY",
           "formatted_price": "¥328.00",
-          "delta": 298
+          "delta": 0
         },
         {
           "item_key": "One-page Fax",
