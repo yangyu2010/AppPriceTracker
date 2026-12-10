@@ -1202,3 +1202,5 @@
 {"event":"disappeared","ts":"2026-12-10T08:00:00Z","country":"cn","app_id":"388624839","item_key":"CamScanner Premium Account 1-year subscription","kind":"iap","old_price":328,"new_price":null}
 {"event":"appeared","ts":"2026-12-10T14:00:00Z","country":"us","app_id":"1017492454","item_key":"YouTube Premium Family#2","kind":"iap","old_price":null,"new_price":34.99}
 {"event":"disappeared","ts":"2026-12-10T14:00:00Z","country":"us","app_id":"1017492454","item_key":"YouTube Red","kind":"iap","old_price":20.99,"new_price":null}
+{"event":"appeared","ts":"2026-12-10T22:00:00Z","country":"us","app_id":"6473753684","item_key":"250 Credits","kind":"iap","old_price":null,"new_price":200}
+{"event":"disappeared","ts":"2026-12-10T22:00:00Z","country":"us","app_id":"6473753684","item_key":"Usage Credits (50)","kind":"iap","old_price":45,"new_price":null}
