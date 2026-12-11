@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T18:30:51.996Z",
-  "data_ts": "2026-12-11T18:00:00Z",
+  "generated_at": "2026-12-11T20:30:48.635Z",
+  "data_ts": "2026-12-11T20:00:00Z",
   "display_timezone": "Asia/Shanghai",
   "apps": [
     {
@@ -275,75 +275,21 @@
       "has_iap": true,
       "items": [
         {
-          "item_key": "1250 Credits",
+          "item_key": "ChatGPT Plus",
           "item_kind": "iap",
-          "name": "1250 Credits",
-          "price": 50,
+          "name": "ChatGPT Plus",
+          "price": 19.99,
           "currency": "USD",
-          "formatted_price": "$50.00",
-          "delta": null
-        },
-        {
-          "item_key": "375 Credits",
-          "item_kind": "iap",
-          "name": "375 Credits",
-          "price": 15,
-          "currency": "USD",
-          "formatted_price": "$15.00",
-          "delta": null
-        },
-        {
-          "item_key": "125 Credits",
-          "item_kind": "iap",
-          "name": "125 Credits",
-          "price": 5,
-          "currency": "USD",
-          "formatted_price": "$5.00",
+          "formatted_price": "$19.99",
           "delta": 0
         },
         {
-          "item_key": "2500 Credits",
+          "item_key": "ChatGPT Go",
           "item_kind": "iap",
-          "name": "2500 Credits",
-          "price": 90,
+          "name": "ChatGPT Go",
+          "price": 8,
           "currency": "USD",
-          "formatted_price": "$90.00",
-          "delta": 0
-        },
-        {
-          "item_key": "ChatGPT Pro 500",
-          "item_kind": "iap",
-          "name": "ChatGPT Pro 500",
-          "price": 500,
-          "currency": "USD",
-          "formatted_price": "$500.00",
-          "delta": 0
-        },
-        {
-          "item_key": "250 Credits, $10",
-          "item_kind": "iap",
-          "name": "250 Credits, $10",
-          "price": 10,
-          "currency": "USD",
-          "formatted_price": "$10.00",
-          "delta": null
-        },
-        {
-          "item_key": "1000 Credits",
-          "item_kind": "iap",
-          "name": "1000 Credits",
-          "price": 40,
-          "currency": "USD",
-          "formatted_price": "$40.00",
-          "delta": null
-        },
-        {
-          "item_key": "500 Credits",
-          "item_kind": "iap",
-          "name": "500 Credits",
-          "price": 20,
-          "currency": "USD",
-          "formatted_price": "$20.00",
+          "formatted_price": "$8.00",
           "delta": 0
         },
         {
@@ -356,12 +302,66 @@
           "delta": 0
         },
         {
+          "item_key": "ChatGPT Pro 200",
+          "item_kind": "iap",
+          "name": "ChatGPT Pro 200",
+          "price": 200,
+          "currency": "USD",
+          "formatted_price": "$200.00",
+          "delta": 0
+        },
+        {
           "item_key": "100 Credits",
           "item_kind": "iap",
           "name": "100 Credits",
           "price": 4,
           "currency": "USD",
           "formatted_price": "$4.00",
+          "delta": 0
+        },
+        {
+          "item_key": "125 Credits",
+          "item_kind": "iap",
+          "name": "125 Credits",
+          "price": 5,
+          "currency": "USD",
+          "formatted_price": "$5.00",
+          "delta": 0
+        },
+        {
+          "item_key": "ChatGPT Plus#2",
+          "item_kind": "iap",
+          "name": "ChatGPT Plus",
+          "price": 200,
+          "currency": "USD",
+          "formatted_price": "$200.00",
+          "delta": 0
+        },
+        {
+          "item_key": "500 Credits",
+          "item_kind": "iap",
+          "name": "500 Credits",
+          "price": 20,
+          "currency": "USD",
+          "formatted_price": "$20.00",
+          "delta": 0
+        },
+        {
+          "item_key": "ChatGPT Pro 500",
+          "item_kind": "iap",
+          "name": "ChatGPT Pro 500",
+          "price": 500,
+          "currency": "USD",
+          "formatted_price": "$500.00",
+          "delta": 0
+        },
+        {
+          "item_key": "2500 Credits",
+          "item_kind": "iap",
+          "name": "2500 Credits",
+          "price": 90,
+          "currency": "USD",
+          "formatted_price": "$90.00",
           "delta": 0
         }
       ],
@@ -696,48 +696,12 @@
       "has_iap": true,
       "items": [
         {
-          "item_key": "汽水会员连续包月",
-          "item_kind": "iap",
-          "name": "汽水会员连续包月",
-          "price": 8,
-          "currency": "CNY",
-          "formatted_price": "¥8.00",
-          "delta": 0
-        },
-        {
-          "item_key": "汽水VIP-连续包月优惠",
-          "item_kind": "iap",
-          "name": "汽水VIP-连续包月优惠",
-          "price": 8,
-          "currency": "CNY",
-          "formatted_price": "¥8.00",
-          "delta": 0
-        },
-        {
           "item_key": "汽水SVIP连续包月",
           "item_kind": "iap",
           "name": "汽水SVIP连续包月",
           "price": 15,
           "currency": "CNY",
           "formatted_price": "¥15.00",
-          "delta": 0
-        },
-        {
-          "item_key": "汽水VIP连续包月",
-          "item_kind": "iap",
-          "name": "汽水VIP连续包月",
-          "price": 8,
-          "currency": "CNY",
-          "formatted_price": "¥8.00",
-          "delta": 0
-        },
-        {
-          "item_key": "汽水VIP-连续包月试用",
-          "item_kind": "iap",
-          "name": "汽水VIP-连续包月试用",
-          "price": 8,
-          "currency": "CNY",
-          "formatted_price": "¥8.00",
           "delta": 0
         },
         {
@@ -750,15 +714,6 @@
           "delta": 0
         },
         {
-          "item_key": "汽水VIP-连续包月优惠#2",
-          "item_kind": "iap",
-          "name": "汽水VIP-连续包月优惠",
-          "price": 8,
-          "currency": "CNY",
-          "formatted_price": "¥8.00",
-          "delta": 0
-        },
-        {
           "item_key": "汽水SVIP连续包月#3",
           "item_kind": "iap",
           "name": "汽水SVIP连续包月",
@@ -766,6 +721,33 @@
           "currency": "CNY",
           "formatted_price": "¥15.00",
           "delta": 0
+        },
+        {
+          "item_key": "7天SVIP",
+          "item_kind": "iap",
+          "name": "7天SVIP",
+          "price": 4.5,
+          "currency": "CNY",
+          "formatted_price": "¥4.50",
+          "delta": null
+        },
+        {
+          "item_key": "15天SVIP",
+          "item_kind": "iap",
+          "name": "15天SVIP",
+          "price": 8.8,
+          "currency": "CNY",
+          "formatted_price": "¥8.80",
+          "delta": null
+        },
+        {
+          "item_key": "3天SVIP",
+          "item_kind": "iap",
+          "name": "3天SVIP",
+          "price": 1.8,
+          "currency": "CNY",
+          "formatted_price": "¥1.80",
+          "delta": null
         },
         {
           "item_key": "汽水SVIP连续包月#4",
@@ -777,13 +759,31 @@
           "delta": 0
         },
         {
-          "item_key": "汽水VIP-连续包月优惠#3",
+          "item_key": "汽水SVIP连续包月#5",
           "item_kind": "iap",
-          "name": "汽水VIP-连续包月优惠",
-          "price": 8,
+          "name": "汽水SVIP连续包月",
+          "price": 15,
           "currency": "CNY",
-          "formatted_price": "¥8.00",
-          "delta": 0
+          "formatted_price": "¥15.00",
+          "delta": null
+        },
+        {
+          "item_key": "汽水4488元充值卡",
+          "item_kind": "iap",
+          "name": "汽水4488元充值卡",
+          "price": 4488,
+          "currency": "CNY",
+          "formatted_price": "¥4,488.00",
+          "delta": null
+        },
+        {
+          "item_key": "汽水440元充值卡",
+          "item_kind": "iap",
+          "name": "汽水440元充值卡",
+          "price": 440,
+          "currency": "CNY",
+          "formatted_price": "¥440.00",
+          "delta": null
         }
       ],
       "iap_status": "ok",

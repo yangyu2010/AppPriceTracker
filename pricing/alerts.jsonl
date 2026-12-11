@@ -1246,3 +1246,23 @@
 {"event":"disappeared","ts":"2026-12-11T18:00:00Z","country":"us","app_id":"6448311069","item_key":"ChatGPT Go","kind":"iap","old_price":8,"new_price":null}
 {"event":"disappeared","ts":"2026-12-11T18:00:00Z","country":"us","app_id":"6448311069","item_key":"ChatGPT Pro 200","kind":"iap","old_price":200,"new_price":null}
 {"event":"disappeared","ts":"2026-12-11T18:00:00Z","country":"us","app_id":"6448311069","item_key":"ChatGPT Plus#2","kind":"iap","old_price":200,"new_price":null}
+{"event":"appeared","ts":"2026-12-11T20:00:00Z","country":"us","app_id":"6448311069","item_key":"ChatGPT Plus","kind":"iap","old_price":null,"new_price":19.99}
+{"event":"appeared","ts":"2026-12-11T20:00:00Z","country":"us","app_id":"6448311069","item_key":"ChatGPT Go","kind":"iap","old_price":null,"new_price":8}
+{"event":"appeared","ts":"2026-12-11T20:00:00Z","country":"us","app_id":"6448311069","item_key":"ChatGPT Pro 200","kind":"iap","old_price":null,"new_price":200}
+{"event":"appeared","ts":"2026-12-11T20:00:00Z","country":"us","app_id":"6448311069","item_key":"ChatGPT Plus#2","kind":"iap","old_price":null,"new_price":200}
+{"event":"disappeared","ts":"2026-12-11T20:00:00Z","country":"us","app_id":"6448311069","item_key":"1250 Credits","kind":"iap","old_price":50,"new_price":null}
+{"event":"disappeared","ts":"2026-12-11T20:00:00Z","country":"us","app_id":"6448311069","item_key":"375 Credits","kind":"iap","old_price":15,"new_price":null}
+{"event":"disappeared","ts":"2026-12-11T20:00:00Z","country":"us","app_id":"6448311069","item_key":"250 Credits, $10","kind":"iap","old_price":10,"new_price":null}
+{"event":"disappeared","ts":"2026-12-11T20:00:00Z","country":"us","app_id":"6448311069","item_key":"1000 Credits","kind":"iap","old_price":40,"new_price":null}
+{"event":"appeared","ts":"2026-12-11T20:00:00Z","country":"cn","app_id":"1605585211","item_key":"7天SVIP","kind":"iap","old_price":null,"new_price":4.5}
+{"event":"appeared","ts":"2026-12-11T20:00:00Z","country":"cn","app_id":"1605585211","item_key":"15天SVIP","kind":"iap","old_price":null,"new_price":8.8}
+{"event":"appeared","ts":"2026-12-11T20:00:00Z","country":"cn","app_id":"1605585211","item_key":"3天SVIP","kind":"iap","old_price":null,"new_price":1.8}
+{"event":"appeared","ts":"2026-12-11T20:00:00Z","country":"cn","app_id":"1605585211","item_key":"汽水SVIP连续包月#5","kind":"iap","old_price":null,"new_price":15}
+{"event":"appeared","ts":"2026-12-11T20:00:00Z","country":"cn","app_id":"1605585211","item_key":"汽水4488元充值卡","kind":"iap","old_price":null,"new_price":4488}
+{"event":"appeared","ts":"2026-12-11T20:00:00Z","country":"cn","app_id":"1605585211","item_key":"汽水440元充值卡","kind":"iap","old_price":null,"new_price":440}
+{"event":"disappeared","ts":"2026-12-11T20:00:00Z","country":"cn","app_id":"1605585211","item_key":"汽水会员连续包月","kind":"iap","old_price":8,"new_price":null}
+{"event":"disappeared","ts":"2026-12-11T20:00:00Z","country":"cn","app_id":"1605585211","item_key":"汽水VIP-连续包月优惠","kind":"iap","old_price":8,"new_price":null}
+{"event":"disappeared","ts":"2026-12-11T20:00:00Z","country":"cn","app_id":"1605585211","item_key":"汽水VIP连续包月","kind":"iap","old_price":8,"new_price":null}
+{"event":"disappeared","ts":"2026-12-11T20:00:00Z","country":"cn","app_id":"1605585211","item_key":"汽水VIP-连续包月试用","kind":"iap","old_price":8,"new_price":null}
+{"event":"disappeared","ts":"2026-12-11T20:00:00Z","country":"cn","app_id":"1605585211","item_key":"汽水VIP-连续包月优惠#2","kind":"iap","old_price":8,"new_price":null}
+{"event":"disappeared","ts":"2026-12-11T20:00:00Z","country":"cn","app_id":"1605585211","item_key":"汽水VIP-连续包月优惠#3","kind":"iap","old_price":8,"new_price":null}
