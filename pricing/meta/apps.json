@@ -14,7 +14,7 @@
     },
     "1443988620|us": {
       "name": "Quantumult X",
-      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/43/3b/72/433b7251-bd8f-1a43-ceb4-87b35cf3dc64/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c5/b7/e2/c5b7e22e-31ca-7d1d-5ef6-13cb7d300f8e/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
       "currency": "USD",
       "kind": "software"
     },
@@ -68,7 +68,7 @@
     },
     "6448311069|us": {
       "name": "ChatGPT",
-      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d7/4d/88/d74d884b-081c-4959-2e9b-8326b767f03b/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d1/e5/17/d1e517d9-869a-532a-a907-c8e70b0c19fd/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg",
       "currency": "USD",
       "kind": "software"
     },
@@ -85,5 +85,5 @@
       "kind": "software"
     }
   },
-  "fetched_at": "2026-12-11T10:24:00.149Z"
+  "fetched_at": "2026-12-11T12:23:47.101Z"
 }
