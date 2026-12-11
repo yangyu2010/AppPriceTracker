@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T20:30:48.635Z",
-  "data_ts": "2026-12-11T20:00:00Z",
+  "generated_at": "2026-12-11T22:30:48.875Z",
+  "data_ts": "2026-12-11T22:00:00Z",
   "display_timezone": "Asia/Shanghai",
   "apps": [
     {
@@ -696,12 +696,48 @@
       "has_iap": true,
       "items": [
         {
+          "item_key": "汽水会员连续包月",
+          "item_kind": "iap",
+          "name": "汽水会员连续包月",
+          "price": 8,
+          "currency": "CNY",
+          "formatted_price": "¥8.00",
+          "delta": 0
+        },
+        {
+          "item_key": "汽水VIP-连续包月优惠",
+          "item_kind": "iap",
+          "name": "汽水VIP-连续包月优惠",
+          "price": 8,
+          "currency": "CNY",
+          "formatted_price": "¥8.00",
+          "delta": 0
+        },
+        {
           "item_key": "汽水SVIP连续包月",
           "item_kind": "iap",
           "name": "汽水SVIP连续包月",
           "price": 15,
           "currency": "CNY",
           "formatted_price": "¥15.00",
+          "delta": 0
+        },
+        {
+          "item_key": "汽水VIP连续包月",
+          "item_kind": "iap",
+          "name": "汽水VIP连续包月",
+          "price": 8,
+          "currency": "CNY",
+          "formatted_price": "¥8.00",
+          "delta": 0
+        },
+        {
+          "item_key": "汽水VIP-连续包月试用",
+          "item_kind": "iap",
+          "name": "汽水VIP-连续包月试用",
+          "price": 8,
+          "currency": "CNY",
+          "formatted_price": "¥8.00",
           "delta": 0
         },
         {
@@ -714,6 +750,15 @@
           "delta": 0
         },
         {
+          "item_key": "汽水VIP-连续包月优惠#2",
+          "item_kind": "iap",
+          "name": "汽水VIP-连续包月优惠",
+          "price": 8,
+          "currency": "CNY",
+          "formatted_price": "¥8.00",
+          "delta": 0
+        },
+        {
           "item_key": "汽水SVIP连续包月#3",
           "item_kind": "iap",
           "name": "汽水SVIP连续包月",
@@ -721,33 +766,6 @@
           "currency": "CNY",
           "formatted_price": "¥15.00",
           "delta": 0
-        },
-        {
-          "item_key": "7天SVIP",
-          "item_kind": "iap",
-          "name": "7天SVIP",
-          "price": 4.5,
-          "currency": "CNY",
-          "formatted_price": "¥4.50",
-          "delta": null
-        },
-        {
-          "item_key": "15天SVIP",
-          "item_kind": "iap",
-          "name": "15天SVIP",
-          "price": 8.8,
-          "currency": "CNY",
-          "formatted_price": "¥8.80",
-          "delta": null
-        },
-        {
-          "item_key": "3天SVIP",
-          "item_kind": "iap",
-          "name": "3天SVIP",
-          "price": 1.8,
-          "currency": "CNY",
-          "formatted_price": "¥1.80",
-          "delta": null
         },
         {
           "item_key": "汽水SVIP连续包月#4",
@@ -759,31 +777,13 @@
           "delta": 0
         },
         {
-          "item_key": "汽水SVIP连续包月#5",
+          "item_key": "汽水VIP-连续包月优惠#3",
           "item_kind": "iap",
-          "name": "汽水SVIP连续包月",
-          "price": 15,
+          "name": "汽水VIP-连续包月优惠",
+          "price": 8,
           "currency": "CNY",
-          "formatted_price": "¥15.00",
-          "delta": null
-        },
-        {
-          "item_key": "汽水4488元充值卡",
-          "item_kind": "iap",
-          "name": "汽水4488元充值卡",
-          "price": 4488,
-          "currency": "CNY",
-          "formatted_price": "¥4,488.00",
-          "delta": null
-        },
-        {
-          "item_key": "汽水440元充值卡",
-          "item_kind": "iap",
-          "name": "汽水440元充值卡",
-          "price": 440,
-          "currency": "CNY",
-          "formatted_price": "¥440.00",
-          "delta": null
+          "formatted_price": "¥8.00",
+          "delta": 0
         }
       ],
       "iap_status": "ok",
