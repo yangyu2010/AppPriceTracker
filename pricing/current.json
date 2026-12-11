@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T16:31:18.472Z",
-  "data_ts": "2026-12-11T16:00:00Z",
+  "generated_at": "2026-12-11T18:30:51.996Z",
+  "data_ts": "2026-12-11T18:00:00Z",
   "display_timezone": "Asia/Shanghai",
   "apps": [
     {
@@ -275,49 +275,22 @@
       "has_iap": true,
       "items": [
         {
-          "item_key": "ChatGPT Plus",
+          "item_key": "1250 Credits",
           "item_kind": "iap",
-          "name": "ChatGPT Plus",
-          "price": 19.99,
+          "name": "1250 Credits",
+          "price": 50,
           "currency": "USD",
-          "formatted_price": "$19.99",
-          "delta": 0
+          "formatted_price": "$50.00",
+          "delta": null
         },
         {
-          "item_key": "ChatGPT Go",
+          "item_key": "375 Credits",
           "item_kind": "iap",
-          "name": "ChatGPT Go",
-          "price": 8,
+          "name": "375 Credits",
+          "price": 15,
           "currency": "USD",
-          "formatted_price": "$8.00",
-          "delta": 0
-        },
-        {
-          "item_key": "ChatGPT Pro 100",
-          "item_kind": "iap",
-          "name": "ChatGPT Pro 100",
-          "price": 100,
-          "currency": "USD",
-          "formatted_price": "$100.00",
-          "delta": 0
-        },
-        {
-          "item_key": "ChatGPT Pro 200",
-          "item_kind": "iap",
-          "name": "ChatGPT Pro 200",
-          "price": 200,
-          "currency": "USD",
-          "formatted_price": "$200.00",
-          "delta": 0
-        },
-        {
-          "item_key": "100 Credits",
-          "item_kind": "iap",
-          "name": "100 Credits",
-          "price": 4,
-          "currency": "USD",
-          "formatted_price": "$4.00",
-          "delta": 0
+          "formatted_price": "$15.00",
+          "delta": null
         },
         {
           "item_key": "125 Credits",
@@ -329,21 +302,12 @@
           "delta": 0
         },
         {
-          "item_key": "ChatGPT Plus#2",
+          "item_key": "2500 Credits",
           "item_kind": "iap",
-          "name": "ChatGPT Plus",
-          "price": 200,
+          "name": "2500 Credits",
+          "price": 90,
           "currency": "USD",
-          "formatted_price": "$200.00",
-          "delta": 0
-        },
-        {
-          "item_key": "500 Credits",
-          "item_kind": "iap",
-          "name": "500 Credits",
-          "price": 20,
-          "currency": "USD",
-          "formatted_price": "$20.00",
+          "formatted_price": "$90.00",
           "delta": 0
         },
         {
@@ -356,12 +320,48 @@
           "delta": 0
         },
         {
-          "item_key": "2500 Credits",
+          "item_key": "250 Credits, $10",
           "item_kind": "iap",
-          "name": "2500 Credits",
-          "price": 90,
+          "name": "250 Credits, $10",
+          "price": 10,
           "currency": "USD",
-          "formatted_price": "$90.00",
+          "formatted_price": "$10.00",
+          "delta": null
+        },
+        {
+          "item_key": "1000 Credits",
+          "item_kind": "iap",
+          "name": "1000 Credits",
+          "price": 40,
+          "currency": "USD",
+          "formatted_price": "$40.00",
+          "delta": null
+        },
+        {
+          "item_key": "500 Credits",
+          "item_kind": "iap",
+          "name": "500 Credits",
+          "price": 20,
+          "currency": "USD",
+          "formatted_price": "$20.00",
+          "delta": 0
+        },
+        {
+          "item_key": "ChatGPT Pro 100",
+          "item_kind": "iap",
+          "name": "ChatGPT Pro 100",
+          "price": 100,
+          "currency": "USD",
+          "formatted_price": "$100.00",
+          "delta": 0
+        },
+        {
+          "item_key": "100 Credits",
+          "item_kind": "iap",
+          "name": "100 Credits",
+          "price": 4,
+          "currency": "USD",
+          "formatted_price": "$4.00",
           "delta": 0
         }
       ],

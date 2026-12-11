@@ -1238,3 +1238,11 @@
 {"event":"disappeared","ts":"2026-12-11T08:00:00Z","country":"us","app_id":"1017492454","item_key":"YouTube Premium Family#2","kind":"iap","old_price":34.99,"new_price":null}
 {"event":"appeared","ts":"2026-12-11T08:00:00Z","country":"cn","app_id":"388624839","item_key":"扫描全能王高级帐户（一年）","kind":"iap","old_price":null,"new_price":298}
 {"event":"disappeared","ts":"2026-12-11T08:00:00Z","country":"cn","app_id":"388624839","item_key":"CamScanner Premium#4","kind":"iap","old_price":343,"new_price":null}
+{"event":"appeared","ts":"2026-12-11T18:00:00Z","country":"us","app_id":"6448311069","item_key":"1250 Credits","kind":"iap","old_price":null,"new_price":50}
+{"event":"appeared","ts":"2026-12-11T18:00:00Z","country":"us","app_id":"6448311069","item_key":"375 Credits","kind":"iap","old_price":null,"new_price":15}
+{"event":"appeared","ts":"2026-12-11T18:00:00Z","country":"us","app_id":"6448311069","item_key":"250 Credits, $10","kind":"iap","old_price":null,"new_price":10}
+{"event":"appeared","ts":"2026-12-11T18:00:00Z","country":"us","app_id":"6448311069","item_key":"1000 Credits","kind":"iap","old_price":null,"new_price":40}
+{"event":"disappeared","ts":"2026-12-11T18:00:00Z","country":"us","app_id":"6448311069","item_key":"ChatGPT Plus","kind":"iap","old_price":19.99,"new_price":null}
+{"event":"disappeared","ts":"2026-12-11T18:00:00Z","country":"us","app_id":"6448311069","item_key":"ChatGPT Go","kind":"iap","old_price":8,"new_price":null}
+{"event":"disappeared","ts":"2026-12-11T18:00:00Z","country":"us","app_id":"6448311069","item_key":"ChatGPT Pro 200","kind":"iap","old_price":200,"new_price":null}
+{"event":"disappeared","ts":"2026-12-11T18:00:00Z","country":"us","app_id":"6448311069","item_key":"ChatGPT Plus#2","kind":"iap","old_price":200,"new_price":null}
