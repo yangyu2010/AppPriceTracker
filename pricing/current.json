@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T08:30:48.096Z",
-  "data_ts": "2026-12-14T08:00:00Z",
+  "generated_at": "2026-12-14T10:31:27.042Z",
+  "data_ts": "2026-12-14T10:00:00Z",
   "display_timezone": "Asia/Shanghai",
   "apps": [
     {
@@ -235,21 +235,21 @@
           "delta": 0
         },
         {
-          "item_key": "Usage Credits (100)",
-          "item_kind": "iap",
-          "name": "Usage Credits (100)",
-          "price": 90,
-          "currency": "USD",
-          "formatted_price": "$90.00",
-          "delta": 0
-        },
-        {
           "item_key": "250 Credits",
           "item_kind": "iap",
           "name": "250 Credits",
           "price": 200,
           "currency": "USD",
           "formatted_price": "$200.00",
+          "delta": 0
+        },
+        {
+          "item_key": "Usage Credits (100)",
+          "item_kind": "iap",
+          "name": "Usage Credits (100)",
+          "price": 90,
+          "currency": "USD",
+          "formatted_price": "$90.00",
           "delta": 0
         },
         {
