@@ -38,7 +38,7 @@
     },
     "1605585211|cn": {
       "name": "汽水音乐 - 随时听好歌",
-      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/32/2a/26/322a26b0-80de-fe3f-04b8-8d1beac10833/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/21/bb/c3/21bbc34d-21e4-0200-47a1-4aa1fd9360da/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
       "currency": "CNY",
       "kind": "software"
     },
@@ -50,7 +50,7 @@
     },
     "1544884479|cn": {
       "name": "蛋仔派对",
-      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/98/20/9f/98209ff9-8aa5-249d-53e0-03df41c25dbd/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5e/f5/70/5ef570ab-7a0b-da5b-7a7a-5c5a8e7dea3b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "currency": "CNY",
       "kind": "software"
     },
@@ -62,7 +62,7 @@
     },
     "6473753684|us": {
       "name": "Claude by Anthropic",
-      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ea/98/be/ea98beed-bde1-a3f9-4d86-2363c56f0bb5/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/71/d6/b3/71d6b381-cc90-8fdd-c497-696d164c2790/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg",
       "currency": "USD",
       "kind": "software"
     },
@@ -85,5 +85,5 @@
       "kind": "software"
     }
   },
-  "fetched_at": "2026-12-14T16:23:52.199Z"
+  "fetched_at": "2026-12-14T18:23:52.031Z"
 }
