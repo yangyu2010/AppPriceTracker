@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T06:30:49.654Z",
-  "data_ts": "2026-12-14T06:00:00Z",
+  "generated_at": "2026-12-14T08:30:48.096Z",
+  "data_ts": "2026-12-14T08:00:00Z",
   "display_timezone": "Asia/Shanghai",
   "apps": [
     {
@@ -190,21 +190,21 @@
           "delta": 0
         },
         {
-          "item_key": "Claude Ultra - Monthly",
-          "item_kind": "iap",
-          "name": "Claude Ultra - Monthly",
-          "price": 249.99,
-          "currency": "USD",
-          "formatted_price": "$249.99",
-          "delta": 0
-        },
-        {
           "item_key": "20 Credits",
           "item_kind": "iap",
           "name": "20 Credits",
           "price": 20,
           "currency": "USD",
           "formatted_price": "$20.00",
+          "delta": 0
+        },
+        {
+          "item_key": "Claude Ultra - Monthly",
+          "item_kind": "iap",
+          "name": "Claude Ultra - Monthly",
+          "price": 249.99,
+          "currency": "USD",
+          "formatted_price": "$249.99",
           "delta": 0
         },
         {
