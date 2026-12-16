@@ -1720,3 +1720,13 @@
 {"event":"disappeared","ts":"2026-12-16T08:00:00Z","country":"cn","app_id":"1544884479","item_key":"4元礼包","kind":"iap","old_price":4,"new_price":null}
 {"event":"disappeared","ts":"2026-12-16T08:00:00Z","country":"cn","app_id":"1544884479","item_key":"3元礼包","kind":"iap","old_price":3,"new_price":null}
 {"event":"disappeared","ts":"2026-12-16T08:00:00Z","country":"cn","app_id":"1544884479","item_key":"2元礼包","kind":"iap","old_price":2,"new_price":null}
+{"event":"appeared","ts":"2026-12-16T14:00:00Z","country":"us","app_id":"6448311069","item_key":"1250 Credits","kind":"iap","old_price":null,"new_price":50}
+{"event":"appeared","ts":"2026-12-16T14:00:00Z","country":"us","app_id":"6448311069","item_key":"375 Credits","kind":"iap","old_price":null,"new_price":15}
+{"event":"appeared","ts":"2026-12-16T14:00:00Z","country":"us","app_id":"6448311069","item_key":"250 Credits, $10","kind":"iap","old_price":null,"new_price":10}
+{"event":"appeared","ts":"2026-12-16T14:00:00Z","country":"us","app_id":"6448311069","item_key":"1000 Credits","kind":"iap","old_price":null,"new_price":40}
+{"event":"disappeared","ts":"2026-12-16T14:00:00Z","country":"us","app_id":"6448311069","item_key":"ChatGPT Plus","kind":"iap","old_price":19.99,"new_price":null}
+{"event":"disappeared","ts":"2026-12-16T14:00:00Z","country":"us","app_id":"6448311069","item_key":"ChatGPT Go","kind":"iap","old_price":8,"new_price":null}
+{"event":"disappeared","ts":"2026-12-16T14:00:00Z","country":"us","app_id":"6448311069","item_key":"ChatGPT Pro 200","kind":"iap","old_price":200,"new_price":null}
+{"event":"disappeared","ts":"2026-12-16T14:00:00Z","country":"us","app_id":"6448311069","item_key":"ChatGPT Plus#2","kind":"iap","old_price":200,"new_price":null}
+{"event":"appeared","ts":"2026-12-16T14:00:00Z","country":"us","app_id":"1017492454","item_key":"YouTube Premium Family#2","kind":"iap","old_price":null,"new_price":34.99}
+{"event":"disappeared","ts":"2026-12-16T14:00:00Z","country":"us","app_id":"1017492454","item_key":"YouTube Red","kind":"iap","old_price":20.99,"new_price":null}
