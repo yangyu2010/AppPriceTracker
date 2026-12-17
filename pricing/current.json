@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T12:30:50.719Z",
-  "data_ts": "2026-12-17T12:00:00Z",
+  "generated_at": "2026-12-17T14:30:48.950Z",
+  "data_ts": "2026-12-17T14:00:00Z",
   "display_timezone": "Asia/Shanghai",
   "apps": [
     {
@@ -459,12 +459,12 @@
           "delta": 0
         },
         {
-          "item_key": "YouTube Red",
+          "item_key": "YouTube Premium Family#2",
           "item_kind": "iap",
-          "name": "YouTube Red",
-          "price": 20.99,
+          "name": "YouTube Premium Family",
+          "price": 34.99,
           "currency": "USD",
-          "formatted_price": "$20.99",
+          "formatted_price": "$34.99",
           "delta": 0
         }
       ],
@@ -947,21 +947,21 @@
           "delta": 0
         },
         {
-          "item_key": "每日一元礼包",
-          "item_kind": "iap",
-          "name": "每日一元礼包",
-          "price": 1,
-          "currency": "CNY",
-          "formatted_price": "¥1.00",
-          "delta": 0
-        },
-        {
           "item_key": "680蛋币",
           "item_kind": "iap",
           "name": "680蛋币",
           "price": 68,
           "currency": "CNY",
           "formatted_price": "¥68.00",
+          "delta": 0
+        },
+        {
+          "item_key": "每日一元礼包",
+          "item_kind": "iap",
+          "name": "每日一元礼包",
+          "price": 1,
+          "currency": "CNY",
+          "formatted_price": "¥1.00",
           "delta": 0
         },
         {
