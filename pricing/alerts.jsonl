@@ -1746,3 +1746,17 @@
 {"event":"disappeared","ts":"2026-12-18T04:00:00Z","country":"us","app_id":"1017492454","item_key":"YouTube Premium Family#2","kind":"iap","old_price":34.99,"new_price":null}
 {"event":"appeared","ts":"2026-12-18T14:00:00Z","country":"us","app_id":"1017492454","item_key":"YouTube Premium Family#2","kind":"iap","old_price":null,"new_price":34.99}
 {"event":"disappeared","ts":"2026-12-18T14:00:00Z","country":"us","app_id":"1017492454","item_key":"YouTube Red","kind":"iap","old_price":20.99,"new_price":null}
+{"event":"appeared","ts":"2026-12-18T18:00:00Z","country":"cn","app_id":"590338362","item_key":"12个月黑胶SVIP","kind":"iap","old_price":null,"new_price":108}
+{"event":"appeared","ts":"2026-12-18T18:00:00Z","country":"cn","app_id":"590338362","item_key":"3个月黑胶SVIP","kind":"iap","old_price":null,"new_price":33}
+{"event":"appeared","ts":"2026-12-18T18:00:00Z","country":"cn","app_id":"590338362","item_key":"3个月黑胶SVIP#2","kind":"iap","old_price":null,"new_price":27}
+{"event":"appeared","ts":"2026-12-18T18:00:00Z","country":"cn","app_id":"590338362","item_key":"1个月黑胶SVIP","kind":"iap","old_price":null,"new_price":11}
+{"event":"appeared","ts":"2026-12-18T18:00:00Z","country":"cn","app_id":"590338362","item_key":"1个月黑胶SVIP#2","kind":"iap","old_price":null,"new_price":9}
+{"event":"appeared","ts":"2026-12-18T18:00:00Z","country":"cn","app_id":"590338362","item_key":"黑胶VIP3个月","kind":"iap","old_price":null,"new_price":21}
+{"event":"appeared","ts":"2026-12-18T18:00:00Z","country":"cn","app_id":"590338362","item_key":"黑胶SVIP9天","kind":"iap","old_price":null,"new_price":10.8}
+{"event":"disappeared","ts":"2026-12-18T18:00:00Z","country":"cn","app_id":"590338362","item_key":"连续包月黑胶VIP","kind":"iap","old_price":15,"new_price":null}
+{"event":"disappeared","ts":"2026-12-18T18:00:00Z","country":"cn","app_id":"590338362","item_key":"连续包月黑胶VIP#2","kind":"iap","old_price":15,"new_price":null}
+{"event":"disappeared","ts":"2026-12-18T18:00:00Z","country":"cn","app_id":"590338362","item_key":"黑胶VIP连续包月(新客专享)","kind":"iap","old_price":15,"new_price":null}
+{"event":"disappeared","ts":"2026-12-18T18:00:00Z","country":"cn","app_id":"590338362","item_key":"连续包月音乐包","kind":"iap","old_price":8,"new_price":null}
+{"event":"disappeared","ts":"2026-12-18T18:00:00Z","country":"cn","app_id":"590338362","item_key":"连续包月黑胶VIP促销","kind":"iap","old_price":15,"new_price":null}
+{"event":"disappeared","ts":"2026-12-18T18:00:00Z","country":"cn","app_id":"590338362","item_key":"黑胶VIP首月5元","kind":"iap","old_price":12,"new_price":null}
+{"event":"disappeared","ts":"2026-12-18T18:00:00Z","country":"cn","app_id":"590338362","item_key":"黑胶VIP连续包月#4","kind":"iap","old_price":15,"new_price":null}
