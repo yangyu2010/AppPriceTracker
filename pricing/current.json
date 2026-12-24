@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T20:31:23.239Z",
-  "data_ts": "2026-12-24T20:00:00Z",
+  "generated_at": "2026-12-24T22:30:53.842Z",
+  "data_ts": "2026-12-24T22:00:00Z",
   "display_timezone": "Asia/Shanghai",
   "apps": [
     {
@@ -347,21 +347,21 @@
           "delta": 0
         },
         {
-          "item_key": "ChatGPT Pro 500",
-          "item_kind": "iap",
-          "name": "ChatGPT Pro 500",
-          "price": 500,
-          "currency": "USD",
-          "formatted_price": "$500.00",
-          "delta": 0
-        },
-        {
           "item_key": "2500 Credits",
           "item_kind": "iap",
           "name": "2500 Credits",
           "price": 90,
           "currency": "USD",
           "formatted_price": "$90.00",
+          "delta": 0
+        },
+        {
+          "item_key": "ChatGPT Pro 500",
+          "item_kind": "iap",
+          "name": "ChatGPT Pro 500",
+          "price": 500,
+          "currency": "USD",
+          "formatted_price": "$500.00",
           "delta": 0
         }
       ],
