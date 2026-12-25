@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T06:31:08.348Z",
-  "data_ts": "2026-12-25T06:00:00Z",
+  "generated_at": "2026-12-25T08:30:51.754Z",
+  "data_ts": "2026-12-25T08:00:00Z",
   "display_timezone": "Asia/Shanghai",
   "apps": [
     {
@@ -414,21 +414,21 @@
           "delta": 0
         },
         {
-          "item_key": "YouTube Music Family",
-          "item_kind": "iap",
-          "name": "YouTube Music Family",
-          "price": 24.99,
-          "currency": "USD",
-          "formatted_price": "$24.99",
-          "delta": 0
-        },
-        {
           "item_key": "YouTube Music#3",
           "item_kind": "iap",
           "name": "YouTube Music",
           "price": 15.99,
           "currency": "USD",
           "formatted_price": "$15.99",
+          "delta": 0
+        },
+        {
+          "item_key": "YouTube Music Family",
+          "item_kind": "iap",
+          "name": "YouTube Music Family",
+          "price": 24.99,
+          "currency": "USD",
+          "formatted_price": "$24.99",
           "delta": 0
         },
         {
@@ -629,21 +629,21 @@
           "delta": 0
         },
         {
-          "item_key": "连续包月音乐包",
-          "item_kind": "iap",
-          "name": "连续包月音乐包",
-          "price": 8,
-          "currency": "CNY",
-          "formatted_price": "¥8.00",
-          "delta": 0
-        },
-        {
           "item_key": "连续包月黑胶VIP促销",
           "item_kind": "iap",
           "name": "连续包月黑胶VIP促销",
           "price": 15,
           "currency": "CNY",
           "formatted_price": "¥15.00",
+          "delta": 0
+        },
+        {
+          "item_key": "连续包月音乐包",
+          "item_kind": "iap",
+          "name": "连续包月音乐包",
+          "price": 8,
+          "currency": "CNY",
+          "formatted_price": "¥8.00",
           "delta": 0
         },
         {
@@ -929,21 +929,21 @@
           "delta": 0
         },
         {
-          "item_key": "一元礼包",
-          "item_kind": "iap",
-          "name": "一元礼包",
-          "price": 1,
-          "currency": "CNY",
-          "formatted_price": "¥1.00",
-          "delta": 0
-        },
-        {
           "item_key": "300蛋币",
           "item_kind": "iap",
           "name": "300蛋币",
           "price": 30,
           "currency": "CNY",
           "formatted_price": "¥30.00",
+          "delta": 0
+        },
+        {
+          "item_key": "一元礼包",
+          "item_kind": "iap",
+          "name": "一元礼包",
+          "price": 1,
+          "currency": "CNY",
+          "formatted_price": "¥1.00",
           "delta": 0
         },
         {
