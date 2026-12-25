@@ -1910,3 +1910,5 @@
 {"event":"disappeared","ts":"2026-12-24T08:00:00Z","country":"us","app_id":"1017492454","item_key":"YouTube Red","kind":"iap","old_price":20.99,"new_price":null}
 {"event":"appeared","ts":"2026-12-25T10:00:00Z","country":"cn","app_id":"388624839","item_key":"扫描全能王高级帐户（一年）","kind":"iap","old_price":null,"new_price":298}
 {"event":"disappeared","ts":"2026-12-25T10:00:00Z","country":"cn","app_id":"388624839","item_key":"CamScanner Premium#4","kind":"iap","old_price":343,"new_price":null}
+{"event":"price_change","ts":"2026-12-25T12:00:00Z","country":"cn","app_id":"388624839","item_key":"CamScanner Premium","kind":"iap","old_price":30,"new_price":343}
+{"event":"price_change","ts":"2026-12-25T12:00:00Z","country":"cn","app_id":"388624839","item_key":"CamScanner Premium#2","kind":"iap","old_price":328,"new_price":343}
