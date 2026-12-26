@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T06:31:03.109Z",
-  "data_ts": "2026-12-26T06:00:00Z",
+  "generated_at": "2026-12-26T08:30:54.852Z",
+  "data_ts": "2026-12-26T08:00:00Z",
   "display_timezone": "Asia/Shanghai",
   "apps": [
     {
@@ -384,7 +384,7 @@
           "price": 15.99,
           "currency": "USD",
           "formatted_price": "$15.99",
-          "delta": 7.5
+          "delta": 0
         },
         {
           "item_key": "YouTube Music#2",
@@ -393,7 +393,7 @@
           "price": 15.99,
           "currency": "USD",
           "formatted_price": "$15.99",
-          "delta": 7.5
+          "delta": 0
         },
         {
           "item_key": "YouTube Premium",
@@ -402,7 +402,7 @@
           "price": 20.99,
           "currency": "USD",
           "formatted_price": "$20.99",
-          "delta": 10.999999999999998
+          "delta": 0
         },
         {
           "item_key": "YouTube Premium#2",
