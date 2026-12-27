@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T04:30:57.531Z",
-  "data_ts": "2026-12-27T04:00:00Z",
+  "generated_at": "2026-12-27T06:30:52.375Z",
+  "data_ts": "2026-12-27T06:00:00Z",
   "display_timezone": "Asia/Shanghai",
   "apps": [
     {
@@ -199,21 +199,21 @@
           "delta": 0
         },
         {
-          "item_key": "Claude Pro - Annual",
-          "item_kind": "iap",
-          "name": "Claude Pro - Annual",
-          "price": 214.99,
-          "currency": "USD",
-          "formatted_price": "$214.99",
-          "delta": 0
-        },
-        {
           "item_key": "20 Credits",
           "item_kind": "iap",
           "name": "20 Credits",
           "price": 20,
           "currency": "USD",
           "formatted_price": "$20.00",
+          "delta": 0
+        },
+        {
+          "item_key": "Claude Pro - Annual",
+          "item_kind": "iap",
+          "name": "Claude Pro - Annual",
+          "price": 214.99,
+          "currency": "USD",
+          "formatted_price": "$214.99",
           "delta": 0
         },
         {
