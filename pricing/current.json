@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T02:31:04.604Z",
-  "data_ts": "2026-12-28T02:00:00Z",
+  "generated_at": "2026-12-28T04:31:23.840Z",
+  "data_ts": "2026-12-28T04:00:00Z",
   "display_timezone": "Asia/Shanghai",
   "apps": [
     {
@@ -190,21 +190,21 @@
           "delta": 0
         },
         {
-          "item_key": "Claude Ultra - Monthly",
-          "item_kind": "iap",
-          "name": "Claude Ultra - Monthly",
-          "price": 249.99,
-          "currency": "USD",
-          "formatted_price": "$249.99",
-          "delta": 0
-        },
-        {
           "item_key": "20 Credits",
           "item_kind": "iap",
           "name": "20 Credits",
           "price": 20,
           "currency": "USD",
           "formatted_price": "$20.00",
+          "delta": 0
+        },
+        {
+          "item_key": "Claude Ultra - Monthly",
+          "item_kind": "iap",
+          "name": "Claude Ultra - Monthly",
+          "price": 249.99,
+          "currency": "USD",
+          "formatted_price": "$249.99",
           "delta": 0
         },
         {
@@ -414,21 +414,21 @@
           "delta": 0
         },
         {
-          "item_key": "YouTube Music Family",
-          "item_kind": "iap",
-          "name": "YouTube Music Family",
-          "price": 24.99,
-          "currency": "USD",
-          "formatted_price": "$24.99",
-          "delta": 0
-        },
-        {
           "item_key": "YouTube Music#3",
           "item_kind": "iap",
           "name": "YouTube Music",
           "price": 15.99,
           "currency": "USD",
           "formatted_price": "$15.99",
+          "delta": 0
+        },
+        {
+          "item_key": "YouTube Music Family",
+          "item_kind": "iap",
+          "name": "YouTube Music Family",
+          "price": 24.99,
+          "currency": "USD",
+          "formatted_price": "$24.99",
           "delta": 0
         },
         {
@@ -490,22 +490,40 @@
           "delta": 0
         },
         {
-          "item_key": "CamScanner Premium",
+          "item_key": "CamScanner Premium Account 1-month subscription",
           "item_kind": "iap",
-          "name": "CamScanner Premium",
-          "price": 30,
+          "name": "CamScanner Premium Account 1-month subscription",
+          "price": 38,
           "currency": "CNY",
-          "formatted_price": "¥30.00",
-          "delta": 0
+          "formatted_price": "¥38.00",
+          "delta": null
         },
         {
-          "item_key": "CamScanner Premium#2",
+          "item_key": "CamScanner Premium Account 1-year subscription",
+          "item_kind": "iap",
+          "name": "CamScanner Premium Account 1-year subscription",
+          "price": 328,
+          "currency": "CNY",
+          "formatted_price": "¥328.00",
+          "delta": null
+        },
+        {
+          "item_key": "CamScanner Premium",
           "item_kind": "iap",
           "name": "CamScanner Premium",
           "price": 328,
           "currency": "CNY",
           "formatted_price": "¥328.00",
-          "delta": 0
+          "delta": 298
+        },
+        {
+          "item_key": "CamScanner Premium#2",
+          "item_kind": "iap",
+          "name": "CamScanner Premium",
+          "price": 30,
+          "currency": "CNY",
+          "formatted_price": "¥30.00",
+          "delta": -298
         },
         {
           "item_key": "One-page Fax",
@@ -514,24 +532,6 @@
           "price": 8,
           "currency": "CNY",
           "formatted_price": "¥8.00",
-          "delta": 0
-        },
-        {
-          "item_key": "3000 C-Points",
-          "item_kind": "iap",
-          "name": "3000 C-Points",
-          "price": 38,
-          "currency": "CNY",
-          "formatted_price": "¥38.00",
-          "delta": 0
-        },
-        {
-          "item_key": "扫描全能王高级帐户（一个月）",
-          "item_kind": "iap",
-          "name": "扫描全能王高级帐户（一个月）",
-          "price": 48,
-          "currency": "CNY",
-          "formatted_price": "¥48.00",
           "delta": 0
         },
         {
@@ -544,18 +544,9 @@
           "delta": 0
         },
         {
-          "item_key": "CamScanner Premium#3",
+          "item_key": "3000 C-Points",
           "item_kind": "iap",
-          "name": "CamScanner Premium",
-          "price": 343,
-          "currency": "CNY",
-          "formatted_price": "¥343.00",
-          "delta": 0
-        },
-        {
-          "item_key": "3000 cp + Six chance to Draw",
-          "item_kind": "iap",
-          "name": "3000 cp + Six chance to Draw",
+          "name": "3000 C-Points",
           "price": 38,
           "currency": "CNY",
           "formatted_price": "¥38.00",
@@ -571,12 +562,21 @@
           "delta": 0
         },
         {
-          "item_key": "扫描全能王高级帐户（一年）",
+          "item_key": "3000 cp + Six chance to Draw",
           "item_kind": "iap",
-          "name": "扫描全能王高级帐户（一年）",
-          "price": 298,
+          "name": "3000 cp + Six chance to Draw",
+          "price": 38,
           "currency": "CNY",
-          "formatted_price": "¥298.00",
+          "formatted_price": "¥38.00",
+          "delta": 0
+        },
+        {
+          "item_key": "CamScanner Premium#3",
+          "item_kind": "iap",
+          "name": "CamScanner Premium",
+          "price": 343,
+          "currency": "CNY",
+          "formatted_price": "¥343.00",
           "delta": 0
         }
       ],
@@ -947,21 +947,21 @@
           "delta": 0
         },
         {
-          "item_key": "680蛋币",
-          "item_kind": "iap",
-          "name": "680蛋币",
-          "price": 68,
-          "currency": "CNY",
-          "formatted_price": "¥68.00",
-          "delta": 0
-        },
-        {
           "item_key": "每日一元礼包",
           "item_kind": "iap",
           "name": "每日一元礼包",
           "price": 1,
           "currency": "CNY",
           "formatted_price": "¥1.00",
+          "delta": 0
+        },
+        {
+          "item_key": "680蛋币",
+          "item_kind": "iap",
+          "name": "680蛋币",
+          "price": 68,
+          "currency": "CNY",
+          "formatted_price": "¥68.00",
           "delta": 0
         },
         {
