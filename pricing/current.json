@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T06:31:07.063Z",
-  "data_ts": "2026-12-28T06:00:00Z",
+  "generated_at": "2026-12-28T08:30:56.537Z",
+  "data_ts": "2026-12-28T08:00:00Z",
   "display_timezone": "Asia/Shanghai",
   "apps": [
     {
@@ -235,21 +235,21 @@
           "delta": 0
         },
         {
-          "item_key": "Usage Credits (50)",
-          "item_kind": "iap",
-          "name": "Usage Credits (50)",
-          "price": 45,
-          "currency": "USD",
-          "formatted_price": "$45.00",
-          "delta": 0
-        },
-        {
           "item_key": "250 Credits",
           "item_kind": "iap",
           "name": "250 Credits",
           "price": 200,
           "currency": "USD",
           "formatted_price": "$200.00",
+          "delta": 0
+        },
+        {
+          "item_key": "Usage Credits (50)",
+          "item_kind": "iap",
+          "name": "Usage Credits (50)",
+          "price": 45,
+          "currency": "USD",
+          "formatted_price": "$45.00",
           "delta": 0
         },
         {
@@ -496,7 +496,7 @@
           "price": 30,
           "currency": "CNY",
           "formatted_price": "¥30.00",
-          "delta": -298
+          "delta": 0
         },
         {
           "item_key": "CamScanner Premium#2",
@@ -505,7 +505,7 @@
           "price": 328,
           "currency": "CNY",
           "formatted_price": "¥328.00",
-          "delta": 298
+          "delta": 0
         },
         {
           "item_key": "One-page Fax",
