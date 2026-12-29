@@ -2041,3 +2041,27 @@
 {"event":"disappeared","ts":"2026-12-29T06:00:00Z","country":"cn","app_id":"1091189122","item_key":"Monthly Pro subscription","kind":"iap","old_price":28,"new_price":null}
 {"event":"disappeared","ts":"2026-12-29T06:00:00Z","country":"cn","app_id":"1091189122","item_key":"Yearly Pro subscription","kind":"iap","old_price":298,"new_price":null}
 {"event":"status_change","ts":"2026-12-29T06:00:00Z","country":"cn","app_id":"1091189122","item_key":"__app__","kind":"status","old_price":"ok","new_price":"error"}
+{"event":"appeared","ts":"2026-12-29T08:00:00Z","country":"cn","app_id":"1091189122","item_key":"Bear Pro","kind":"iap","old_price":null,"new_price":22}
+{"event":"appeared","ts":"2026-12-29T08:00:00Z","country":"cn","app_id":"1091189122","item_key":"Bear Pro#2","kind":"iap","old_price":null,"new_price":198}
+{"event":"appeared","ts":"2026-12-29T08:00:00Z","country":"cn","app_id":"1091189122","item_key":"Monthly Pro subscription","kind":"iap","old_price":null,"new_price":28}
+{"event":"appeared","ts":"2026-12-29T08:00:00Z","country":"cn","app_id":"1091189122","item_key":"Yearly Pro subscription","kind":"iap","old_price":null,"new_price":298}
+{"event":"appeared","ts":"2026-12-29T08:00:00Z","country":"cn","app_id":"1605585211","item_key":"汽水SVIP连续包年","kind":"iap","old_price":null,"new_price":220}
+{"event":"appeared","ts":"2026-12-29T08:00:00Z","country":"cn","app_id":"1605585211","item_key":"汽水SVIP连续包年#2","kind":"iap","old_price":null,"new_price":220}
+{"event":"appeared","ts":"2026-12-29T08:00:00Z","country":"cn","app_id":"1605585211","item_key":"汽水SVIP连续包年#3","kind":"iap","old_price":null,"new_price":220}
+{"event":"appeared","ts":"2026-12-29T08:00:00Z","country":"cn","app_id":"1605585211","item_key":"汽水SVIP连续包年#4","kind":"iap","old_price":null,"new_price":220}
+{"event":"appeared","ts":"2026-12-29T08:00:00Z","country":"cn","app_id":"1605585211","item_key":"汽水SVIP连续包年#5","kind":"iap","old_price":null,"new_price":220}
+{"event":"appeared","ts":"2026-12-29T08:00:00Z","country":"cn","app_id":"1605585211","item_key":"汽水SVIP连续包年#6","kind":"iap","old_price":null,"new_price":220}
+{"event":"appeared","ts":"2026-12-29T08:00:00Z","country":"cn","app_id":"1605585211","item_key":"汽水VIP连续包年","kind":"iap","old_price":null,"new_price":110}
+{"event":"appeared","ts":"2026-12-29T08:00:00Z","country":"cn","app_id":"1605585211","item_key":"汽水VIP连续包年#2","kind":"iap","old_price":null,"new_price":110}
+{"event":"appeared","ts":"2026-12-29T08:00:00Z","country":"cn","app_id":"1605585211","item_key":"汽水VIP连续包年#3","kind":"iap","old_price":null,"new_price":110}
+{"event":"appeared","ts":"2026-12-29T08:00:00Z","country":"cn","app_id":"1605585211","item_key":"汽水VIP连续包年#4","kind":"iap","old_price":null,"new_price":110}
+{"event":"disappeared","ts":"2026-12-29T08:00:00Z","country":"cn","app_id":"1605585211","item_key":"汽水会员连续包月","kind":"iap","old_price":8,"new_price":null}
+{"event":"disappeared","ts":"2026-12-29T08:00:00Z","country":"cn","app_id":"1605585211","item_key":"汽水VIP-连续包月优惠","kind":"iap","old_price":8,"new_price":null}
+{"event":"disappeared","ts":"2026-12-29T08:00:00Z","country":"cn","app_id":"1605585211","item_key":"汽水SVIP连续包月","kind":"iap","old_price":15,"new_price":null}
+{"event":"disappeared","ts":"2026-12-29T08:00:00Z","country":"cn","app_id":"1605585211","item_key":"汽水VIP连续包月","kind":"iap","old_price":8,"new_price":null}
+{"event":"disappeared","ts":"2026-12-29T08:00:00Z","country":"cn","app_id":"1605585211","item_key":"汽水VIP-连续包月试用","kind":"iap","old_price":8,"new_price":null}
+{"event":"disappeared","ts":"2026-12-29T08:00:00Z","country":"cn","app_id":"1605585211","item_key":"汽水VIP-连续包月优惠#2","kind":"iap","old_price":8,"new_price":null}
+{"event":"disappeared","ts":"2026-12-29T08:00:00Z","country":"cn","app_id":"1605585211","item_key":"汽水SVIP连续包月#2","kind":"iap","old_price":15,"new_price":null}
+{"event":"disappeared","ts":"2026-12-29T08:00:00Z","country":"cn","app_id":"1605585211","item_key":"汽水SVIP连续包月#3","kind":"iap","old_price":15,"new_price":null}
+{"event":"disappeared","ts":"2026-12-29T08:00:00Z","country":"cn","app_id":"1605585211","item_key":"汽水SVIP连续包月#4","kind":"iap","old_price":15,"new_price":null}
+{"event":"disappeared","ts":"2026-12-29T08:00:00Z","country":"cn","app_id":"1605585211","item_key":"汽水VIP-连续包月优惠#3","kind":"iap","old_price":8,"new_price":null}

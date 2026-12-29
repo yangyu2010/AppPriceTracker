@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T06:31:52.788Z",
-  "data_ts": "2026-12-29T06:00:00Z",
+  "generated_at": "2026-12-29T08:31:09.506Z",
+  "data_ts": "2026-12-29T08:00:00Z",
   "display_timezone": "Asia/Shanghai",
   "apps": [
     {
@@ -119,12 +119,48 @@
       "pricing": "free",
       "platform": "macos",
       "country": "cn",
-      "status": "error",
-      "has_iap": false,
-      "items": [],
-      "iap_status": "error",
-      "locale_fallback": false,
-      "error": "HTTP 429"
+      "status": "ok",
+      "has_iap": true,
+      "items": [
+        {
+          "item_key": "Bear Pro",
+          "item_kind": "iap",
+          "name": "Bear Pro",
+          "price": 22,
+          "currency": "CNY",
+          "formatted_price": "¥22.00",
+          "delta": 0
+        },
+        {
+          "item_key": "Bear Pro#2",
+          "item_kind": "iap",
+          "name": "Bear Pro",
+          "price": 198,
+          "currency": "CNY",
+          "formatted_price": "¥198.00",
+          "delta": 0
+        },
+        {
+          "item_key": "Monthly Pro subscription",
+          "item_kind": "iap",
+          "name": "Monthly Pro subscription",
+          "price": 28,
+          "currency": "CNY",
+          "formatted_price": "¥28.00",
+          "delta": 0
+        },
+        {
+          "item_key": "Yearly Pro subscription",
+          "item_kind": "iap",
+          "name": "Yearly Pro subscription",
+          "price": 298,
+          "currency": "CNY",
+          "formatted_price": "¥298.00",
+          "delta": 0
+        }
+      ],
+      "iap_status": "ok",
+      "locale_fallback": false
     },
     {
       "app_id": "6473753684",
@@ -660,94 +696,94 @@
       "has_iap": true,
       "items": [
         {
-          "item_key": "汽水会员连续包月",
+          "item_key": "汽水SVIP连续包年",
           "item_kind": "iap",
-          "name": "汽水会员连续包月",
-          "price": 8,
+          "name": "汽水SVIP连续包年",
+          "price": 220,
           "currency": "CNY",
-          "formatted_price": "¥8.00",
-          "delta": 0
+          "formatted_price": "¥220.00",
+          "delta": null
         },
         {
-          "item_key": "汽水VIP-连续包月优惠",
+          "item_key": "汽水SVIP连续包年#2",
           "item_kind": "iap",
-          "name": "汽水VIP-连续包月优惠",
-          "price": 8,
+          "name": "汽水SVIP连续包年",
+          "price": 220,
           "currency": "CNY",
-          "formatted_price": "¥8.00",
-          "delta": 0
+          "formatted_price": "¥220.00",
+          "delta": null
         },
         {
-          "item_key": "汽水SVIP连续包月",
+          "item_key": "汽水SVIP连续包年#3",
           "item_kind": "iap",
-          "name": "汽水SVIP连续包月",
-          "price": 15,
+          "name": "汽水SVIP连续包年",
+          "price": 220,
           "currency": "CNY",
-          "formatted_price": "¥15.00",
-          "delta": 0
+          "formatted_price": "¥220.00",
+          "delta": null
         },
         {
-          "item_key": "汽水VIP连续包月",
+          "item_key": "汽水SVIP连续包年#4",
           "item_kind": "iap",
-          "name": "汽水VIP连续包月",
-          "price": 8,
+          "name": "汽水SVIP连续包年",
+          "price": 220,
           "currency": "CNY",
-          "formatted_price": "¥8.00",
-          "delta": 0
+          "formatted_price": "¥220.00",
+          "delta": null
         },
         {
-          "item_key": "汽水VIP-连续包月试用",
+          "item_key": "汽水SVIP连续包年#5",
           "item_kind": "iap",
-          "name": "汽水VIP-连续包月试用",
-          "price": 8,
+          "name": "汽水SVIP连续包年",
+          "price": 220,
           "currency": "CNY",
-          "formatted_price": "¥8.00",
-          "delta": 0
+          "formatted_price": "¥220.00",
+          "delta": null
         },
         {
-          "item_key": "汽水VIP-连续包月优惠#2",
+          "item_key": "汽水SVIP连续包年#6",
           "item_kind": "iap",
-          "name": "汽水VIP-连续包月优惠",
-          "price": 8,
+          "name": "汽水SVIP连续包年",
+          "price": 220,
           "currency": "CNY",
-          "formatted_price": "¥8.00",
-          "delta": 0
+          "formatted_price": "¥220.00",
+          "delta": null
         },
         {
-          "item_key": "汽水SVIP连续包月#2",
+          "item_key": "汽水VIP连续包年",
           "item_kind": "iap",
-          "name": "汽水SVIP连续包月",
-          "price": 15,
+          "name": "汽水VIP连续包年",
+          "price": 110,
           "currency": "CNY",
-          "formatted_price": "¥15.00",
-          "delta": 0
+          "formatted_price": "¥110.00",
+          "delta": null
         },
         {
-          "item_key": "汽水SVIP连续包月#3",
+          "item_key": "汽水VIP连续包年#2",
           "item_kind": "iap",
-          "name": "汽水SVIP连续包月",
-          "price": 15,
+          "name": "汽水VIP连续包年",
+          "price": 110,
           "currency": "CNY",
-          "formatted_price": "¥15.00",
-          "delta": 0
+          "formatted_price": "¥110.00",
+          "delta": null
         },
         {
-          "item_key": "汽水SVIP连续包月#4",
+          "item_key": "汽水VIP连续包年#3",
           "item_kind": "iap",
-          "name": "汽水SVIP连续包月",
-          "price": 15,
+          "name": "汽水VIP连续包年",
+          "price": 110,
           "currency": "CNY",
-          "formatted_price": "¥15.00",
-          "delta": 0
+          "formatted_price": "¥110.00",
+          "delta": null
         },
         {
-          "item_key": "汽水VIP-连续包月优惠#3",
+          "item_key": "汽水VIP连续包年#4",
           "item_kind": "iap",
-          "name": "汽水VIP-连续包月优惠",
-          "price": 8,
+          "name": "汽水VIP连续包年",
+          "price": 110,
           "currency": "CNY",
-          "formatted_price": "¥8.00",
-          "delta": 0
+          "formatted_price": "¥110.00",
+          "delta": null
         }
       ],
       "iap_status": "ok",
