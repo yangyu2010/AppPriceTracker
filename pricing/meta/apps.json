@@ -50,7 +50,7 @@
     },
     "1544884479|cn": {
       "name": "蛋仔派对",
-      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a4/3d/76/a43d7646-d82b-d5b5-da6e-817a27da0ffb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/19/39/78/1939788c-ebd9-c880-3c6e-f6687debe2c3/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "currency": "CNY",
       "kind": "software"
     },
@@ -85,5 +85,5 @@
       "kind": "software"
     }
   },
-  "fetched_at": "2026-12-29T10:23:52.528Z"
+  "fetched_at": "2026-12-29T12:23:51.894Z"
 }
