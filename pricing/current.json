@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T02:31:51.642Z",
-  "data_ts": "2026-12-29T02:00:00Z",
+  "generated_at": "2026-12-29T04:31:52.289Z",
+  "data_ts": "2026-12-29T04:00:00Z",
   "display_timezone": "Asia/Shanghai",
   "apps": [
     {
@@ -190,21 +190,21 @@
           "delta": 0
         },
         {
-          "item_key": "Claude Ultra - Monthly",
-          "item_kind": "iap",
-          "name": "Claude Ultra - Monthly",
-          "price": 249.99,
-          "currency": "USD",
-          "formatted_price": "$249.99",
-          "delta": 0
-        },
-        {
           "item_key": "20 Credits",
           "item_kind": "iap",
           "name": "20 Credits",
           "price": 20,
           "currency": "USD",
           "formatted_price": "$20.00",
+          "delta": 0
+        },
+        {
+          "item_key": "Claude Ultra - Monthly",
+          "item_kind": "iap",
+          "name": "Claude Ultra - Monthly",
+          "price": 249.99,
+          "currency": "USD",
+          "formatted_price": "$249.99",
           "delta": 0
         },
         {
@@ -571,13 +571,13 @@
           "delta": 0
         },
         {
-          "item_key": "扫描全能王高级帐户（一年）",
+          "item_key": "CamScanner Premium#4",
           "item_kind": "iap",
-          "name": "扫描全能王高级帐户（一年）",
-          "price": 298,
+          "name": "CamScanner Premium",
+          "price": 343,
           "currency": "CNY",
-          "formatted_price": "¥298.00",
-          "delta": 0
+          "formatted_price": "¥343.00",
+          "delta": null
         }
       ],
       "iap_status": "ok",
@@ -929,21 +929,21 @@
           "delta": 0
         },
         {
-          "item_key": "一元礼包",
-          "item_kind": "iap",
-          "name": "一元礼包",
-          "price": 1,
-          "currency": "CNY",
-          "formatted_price": "¥1.00",
-          "delta": 0
-        },
-        {
           "item_key": "300蛋币",
           "item_kind": "iap",
           "name": "300蛋币",
           "price": 30,
           "currency": "CNY",
           "formatted_price": "¥30.00",
+          "delta": 0
+        },
+        {
+          "item_key": "一元礼包",
+          "item_kind": "iap",
+          "name": "一元礼包",
+          "price": 1,
+          "currency": "CNY",
+          "formatted_price": "¥1.00",
           "delta": 0
         },
         {
