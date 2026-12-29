@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T04:31:52.289Z",
-  "data_ts": "2026-12-29T04:00:00Z",
+  "generated_at": "2026-12-29T06:31:52.788Z",
+  "data_ts": "2026-12-29T06:00:00Z",
   "display_timezone": "Asia/Shanghai",
   "apps": [
     {
@@ -119,48 +119,12 @@
       "pricing": "free",
       "platform": "macos",
       "country": "cn",
-      "status": "ok",
-      "has_iap": true,
-      "items": [
-        {
-          "item_key": "Bear Pro",
-          "item_kind": "iap",
-          "name": "Bear Pro",
-          "price": 22,
-          "currency": "CNY",
-          "formatted_price": "¥22.00",
-          "delta": 0
-        },
-        {
-          "item_key": "Bear Pro#2",
-          "item_kind": "iap",
-          "name": "Bear Pro",
-          "price": 198,
-          "currency": "CNY",
-          "formatted_price": "¥198.00",
-          "delta": 0
-        },
-        {
-          "item_key": "Monthly Pro subscription",
-          "item_kind": "iap",
-          "name": "Monthly Pro subscription",
-          "price": 28,
-          "currency": "CNY",
-          "formatted_price": "¥28.00",
-          "delta": 0
-        },
-        {
-          "item_key": "Yearly Pro subscription",
-          "item_kind": "iap",
-          "name": "Yearly Pro subscription",
-          "price": 298,
-          "currency": "CNY",
-          "formatted_price": "¥298.00",
-          "delta": 0
-        }
-      ],
-      "iap_status": "ok",
-      "locale_fallback": false
+      "status": "error",
+      "has_iap": false,
+      "items": [],
+      "iap_status": "error",
+      "locale_fallback": false,
+      "error": "HTTP 429"
     },
     {
       "app_id": "6473753684",
@@ -190,21 +154,21 @@
           "delta": 0
         },
         {
-          "item_key": "20 Credits",
-          "item_kind": "iap",
-          "name": "20 Credits",
-          "price": 20,
-          "currency": "USD",
-          "formatted_price": "$20.00",
-          "delta": 0
-        },
-        {
           "item_key": "Claude Ultra - Monthly",
           "item_kind": "iap",
           "name": "Claude Ultra - Monthly",
           "price": 249.99,
           "currency": "USD",
           "formatted_price": "$249.99",
+          "delta": 0
+        },
+        {
+          "item_key": "20 Credits",
+          "item_kind": "iap",
+          "name": "20 Credits",
+          "price": 20,
+          "currency": "USD",
+          "formatted_price": "$20.00",
           "delta": 0
         },
         {
@@ -414,21 +378,21 @@
           "delta": 0
         },
         {
-          "item_key": "YouTube Music Family",
-          "item_kind": "iap",
-          "name": "YouTube Music Family",
-          "price": 24.99,
-          "currency": "USD",
-          "formatted_price": "$24.99",
-          "delta": 0
-        },
-        {
           "item_key": "YouTube Music#3",
           "item_kind": "iap",
           "name": "YouTube Music",
           "price": 15.99,
           "currency": "USD",
           "formatted_price": "$15.99",
+          "delta": 0
+        },
+        {
+          "item_key": "YouTube Music Family",
+          "item_kind": "iap",
+          "name": "YouTube Music Family",
+          "price": 24.99,
+          "currency": "USD",
+          "formatted_price": "$24.99",
           "delta": 0
         },
         {
@@ -577,7 +541,7 @@
           "price": 343,
           "currency": "CNY",
           "formatted_price": "¥343.00",
-          "delta": null
+          "delta": 0
         }
       ],
       "iap_status": "ok",
