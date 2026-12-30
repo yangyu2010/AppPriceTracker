@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T04:31:13.517Z",
-  "data_ts": "2026-12-30T04:00:00Z",
+  "generated_at": "2026-12-30T06:30:50.396Z",
+  "data_ts": "2026-12-30T06:00:00Z",
   "display_timezone": "Asia/Shanghai",
   "apps": [
     {
@@ -190,21 +190,21 @@
           "delta": 0
         },
         {
-          "item_key": "20 Credits",
-          "item_kind": "iap",
-          "name": "20 Credits",
-          "price": 20,
-          "currency": "USD",
-          "formatted_price": "$20.00",
-          "delta": 0
-        },
-        {
           "item_key": "Claude Ultra - Monthly",
           "item_kind": "iap",
           "name": "Claude Ultra - Monthly",
           "price": 249.99,
           "currency": "USD",
           "formatted_price": "$249.99",
+          "delta": 0
+        },
+        {
+          "item_key": "20 Credits",
+          "item_kind": "iap",
+          "name": "20 Credits",
+          "price": 20,
+          "currency": "USD",
+          "formatted_price": "$20.00",
           "delta": 0
         },
         {
@@ -311,21 +311,21 @@
           "delta": 0
         },
         {
-          "item_key": "100 Credits",
-          "item_kind": "iap",
-          "name": "100 Credits",
-          "price": 4,
-          "currency": "USD",
-          "formatted_price": "$4.00",
-          "delta": 0
-        },
-        {
           "item_key": "125 Credits",
           "item_kind": "iap",
           "name": "125 Credits",
           "price": 5,
           "currency": "USD",
           "formatted_price": "$5.00",
+          "delta": 0
+        },
+        {
+          "item_key": "100 Credits",
+          "item_kind": "iap",
+          "name": "100 Credits",
+          "price": 4,
+          "currency": "USD",
+          "formatted_price": "$4.00",
           "delta": 0
         },
         {
@@ -347,21 +347,21 @@
           "delta": 0
         },
         {
-          "item_key": "2500 Credits",
-          "item_kind": "iap",
-          "name": "2500 Credits",
-          "price": 90,
-          "currency": "USD",
-          "formatted_price": "$90.00",
-          "delta": 0
-        },
-        {
           "item_key": "ChatGPT Pro 500",
           "item_kind": "iap",
           "name": "ChatGPT Pro 500",
           "price": 500,
           "currency": "USD",
           "formatted_price": "$500.00",
+          "delta": 0
+        },
+        {
+          "item_key": "2500 Credits",
+          "item_kind": "iap",
+          "name": "2500 Credits",
+          "price": 90,
+          "currency": "USD",
+          "formatted_price": "$90.00",
           "delta": 0
         }
       ],
@@ -459,13 +459,13 @@
           "delta": 0
         },
         {
-          "item_key": "YouTube Premium Family#2",
+          "item_key": "YouTube Red",
           "item_kind": "iap",
-          "name": "YouTube Premium Family",
-          "price": 34.99,
+          "name": "YouTube Red",
+          "price": 20.99,
           "currency": "USD",
-          "formatted_price": "$34.99",
-          "delta": 0
+          "formatted_price": "$20.99",
+          "delta": null
         }
       ],
       "iap_status": "ok",
@@ -629,21 +629,21 @@
           "delta": 0
         },
         {
-          "item_key": "连续包月黑胶VIP促销",
-          "item_kind": "iap",
-          "name": "连续包月黑胶VIP促销",
-          "price": 15,
-          "currency": "CNY",
-          "formatted_price": "¥15.00",
-          "delta": 0
-        },
-        {
           "item_key": "连续包月音乐包",
           "item_kind": "iap",
           "name": "连续包月音乐包",
           "price": 8,
           "currency": "CNY",
           "formatted_price": "¥8.00",
+          "delta": 0
+        },
+        {
+          "item_key": "连续包月黑胶VIP促销",
+          "item_kind": "iap",
+          "name": "连续包月黑胶VIP促销",
+          "price": 15,
+          "currency": "CNY",
+          "formatted_price": "¥15.00",
           "delta": 0
         },
         {
