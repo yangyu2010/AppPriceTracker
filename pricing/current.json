@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T20:30:47.824Z",
-  "data_ts": "2027-01-01T20:00:00Z",
+  "generated_at": "2027-01-01T22:31:02.021Z",
+  "data_ts": "2027-01-01T22:00:00Z",
   "display_timezone": "Asia/Shanghai",
   "apps": [
     {
@@ -911,18 +911,18 @@
           "delta": 0
         },
         {
-          "item_key": "10蛋币",
+          "item_key": "一元礼包",
           "item_kind": "iap",
-          "name": "10蛋币",
+          "name": "一元礼包",
           "price": 1,
           "currency": "CNY",
           "formatted_price": "¥1.00",
           "delta": 0
         },
         {
-          "item_key": "一元礼包",
+          "item_key": "10蛋币",
           "item_kind": "iap",
-          "name": "一元礼包",
+          "name": "10蛋币",
           "price": 1,
           "currency": "CNY",
           "formatted_price": "¥1.00",
