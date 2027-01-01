@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T12:30:48.152Z",
-  "data_ts": "2027-01-01T12:00:00Z",
+  "generated_at": "2027-01-01T14:30:46.507Z",
+  "data_ts": "2027-01-01T14:00:00Z",
   "display_timezone": "Asia/Shanghai",
   "apps": [
     {
@@ -826,21 +826,21 @@
           "delta": 0
         },
         {
-          "item_key": "超级会员连续包月",
-          "item_kind": "iap",
-          "name": "超级会员连续包月",
-          "price": 19,
-          "currency": "CNY",
-          "formatted_price": "¥19.00",
-          "delta": 0
-        },
-        {
           "item_key": "30个乐币",
           "item_kind": "iap",
           "name": "30个乐币",
           "price": 3,
           "currency": "CNY",
           "formatted_price": "¥3.00",
+          "delta": 0
+        },
+        {
+          "item_key": "超级会员连续包月",
+          "item_kind": "iap",
+          "name": "超级会员连续包月",
+          "price": 19,
+          "currency": "CNY",
+          "formatted_price": "¥19.00",
           "delta": 0
         },
         {
@@ -920,21 +920,21 @@
           "delta": 0
         },
         {
-          "item_key": "6元礼包",
-          "item_kind": "iap",
-          "name": "6元礼包",
-          "price": 6,
-          "currency": "CNY",
-          "formatted_price": "¥6.00",
-          "delta": 0
-        },
-        {
           "item_key": "一元礼包",
           "item_kind": "iap",
           "name": "一元礼包",
           "price": 1,
           "currency": "CNY",
           "formatted_price": "¥1.00",
+          "delta": 0
+        },
+        {
+          "item_key": "6元礼包",
+          "item_kind": "iap",
+          "name": "6元礼包",
+          "price": 6,
+          "currency": "CNY",
+          "formatted_price": "¥6.00",
           "delta": 0
         },
         {
