@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-02T14:30:46.309Z",
-  "data_ts": "2027-01-02T14:00:00Z",
+  "generated_at": "2027-01-02T16:30:47.029Z",
+  "data_ts": "2027-01-02T16:00:00Z",
   "display_timezone": "Asia/Shanghai",
   "apps": [
     {
@@ -414,21 +414,21 @@
           "delta": 0
         },
         {
-          "item_key": "YouTube Music#3",
-          "item_kind": "iap",
-          "name": "YouTube Music",
-          "price": 15.99,
-          "currency": "USD",
-          "formatted_price": "$15.99",
-          "delta": 0
-        },
-        {
           "item_key": "YouTube Music Family",
           "item_kind": "iap",
           "name": "YouTube Music Family",
           "price": 24.99,
           "currency": "USD",
           "formatted_price": "$24.99",
+          "delta": 0
+        },
+        {
+          "item_key": "YouTube Music#3",
+          "item_kind": "iap",
+          "name": "YouTube Music",
+          "price": 15.99,
+          "currency": "USD",
+          "formatted_price": "$15.99",
           "delta": 0
         },
         {
@@ -911,18 +911,18 @@
           "delta": 0
         },
         {
-          "item_key": "10蛋币",
+          "item_key": "一元礼包",
           "item_kind": "iap",
-          "name": "10蛋币",
+          "name": "一元礼包",
           "price": 1,
           "currency": "CNY",
           "formatted_price": "¥1.00",
           "delta": 0
         },
         {
-          "item_key": "一元礼包",
+          "item_key": "10蛋币",
           "item_kind": "iap",
-          "name": "一元礼包",
+          "name": "10蛋币",
           "price": 1,
           "currency": "CNY",
           "formatted_price": "¥1.00",
